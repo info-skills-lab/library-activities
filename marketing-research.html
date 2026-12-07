@@ -787,7 +787,7 @@ const P4={t:false,l:false,perfect:true,fin(){if(this.t&&this.l)G.complete(4,this
  qh.addEventListener('click',e=>{const b=e.target.closest('.wq');if(!b)return;const i=b.dataset.i;tagged[i]=tagged[i]===cur?'':cur;draw();$('#qfb').innerHTML='';qh.querySelector(`[data-i="${i}"]`).focus()});draw();
  $('#qchk').addEventListener('click',()=>{let ok=0;const fb=[];W.forEach((w,i)=>{const g=(tagged[i]||'')===w[1]||(w[0]==='marketed to'&&tagged[i]==='con');if(g)ok++;else fb.push(`<li><span class="no">✗</span> <b>${esc(w[0])}</b> ${w[1]?'is a '+NAMES[w[1]].toLowerCase()+'.':'is not needed for searching.'}</li>`)});
   const all=ok===W.length;checks++;
-  $('#qfb').innerHTML=all?`<li><span class="ok">✓ All correct.</span> Your search could be <b>"plant based milk" AND "young consumers"</b>, then limit it to Australia and 2020 onwards. Now try <b>2 Build your search</b>.</li>`:fb.join('')+`<li>Key concepts become your search words. Limiting words narrow your search by place, time, organisation or source type.</li>`;
+  $('#qfb').innerHTML=all?`<li><span class="ok">✓ All correct.</span> Your search could start with <b>"plant based" AND milk AND consumer*</b>. Then limit it to Australia and 2020 onwards. Now try <b>2 Build your search</b>.</li>`:fb.join('')+`<li>Key concepts become your search words. Limiting words narrow your search by place, time, organisation or source type.</li>`;
   if(all){if(!P4.t){P4.t=true;P4.perfect=checks===1}$('#bdT1').classList.add('done');P4.fin()}});
  $('#qrst').addEventListener('click',()=>{tagged={};draw();$('#qfb').innerHTML='';qh.querySelector('.wq').focus()});
 })();
@@ -935,15 +935,15 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
 
 /* ================= P8 Consumer marketing scenarios ================= */
 (function(){const host=$('#scn');if(!host)return;
- const SC=[{n:'Scenario A',t:'A plant-based milk brand wants more Gen Z customers to buy its products.',w:[['A',0],['plant-based milk',1],['brand wants more',0],['Gen Z customers',1],['to',0],['buy',1],['its products',0]],
-   k:[['plant-based milk','"plant based" OR "non dairy" OR soy OR oat','milk'],['Gen Z customers','"Generation Z" OR "Gen Z" OR "young consumers"'],['buy','purchas* OR buy*']],
-   q:'("plant based" OR "non dairy" OR soy OR oat) AND milk AND ("Generation Z" OR "Gen Z" OR "young consumers") AND (purchas* OR buy*)'},
-  {n:'Scenario B',t:'An oat milk brand wants to tell Australian shoppers about its lower carbon emissions.',w:[['An',0],['oat milk',1],['brand wants to tell',0],['Australian',1],['shoppers',1],['about its lower',0],['carbon emissions',1]],
-   k:[['oat milk','"oat milk" OR "plant based milk"'],['Australian','Australia*'],['shoppers','consumer* OR shopper*'],['carbon emissions','"carbon emissions" OR "carbon footprint" OR sustainab*']],
-   q:'("oat milk" OR "plant based milk") AND Australia* AND (consumer* OR shopper*) AND ("carbon emissions" OR "carbon footprint" OR sustainab*)'},
+ const SC=[{n:'Scenario A',t:'A plant-based milk brand wants to understand why customers buy its products.',w:[['A',0],['plant-based milk',1],['brand wants to understand why',0],['customers',1],['buy',1],['its products',0]],
+   k:[['plant-based milk','"plant based" OR "non dairy" OR soy OR oat OR almond','milk'],['customers and buy','consumer* OR purchas*']],
+   q:'("plant based" OR "non dairy" OR soy OR oat OR almond) AND milk AND (consumer* OR purchas*)'},
+  {n:'Scenario B',t:'An oat milk brand wants to tell shoppers about its lower impact on the environment.',w:[['An',0],['oat milk',1],['brand wants to tell',0],['shoppers',1],['about its lower',0],['impact on the environment',1]],
+   k:[['oat milk','"plant based" OR "non dairy" OR soy OR oat','milk'],['impact on the environment','sustainab* OR environment* OR "carbon footprint"'],['shoppers','consumer*']],
+   q:'("plant based" OR "non dairy" OR soy OR oat) AND milk AND (sustainab* OR environment* OR "carbon footprint") AND consumer*'},
   {n:'Scenario C',t:'A cafe chain wants to know if an oat milk surcharge makes customers buy less.',w:[['A cafe chain wants to know if an',0],['oat milk',1],['surcharge',1],['makes',0],['customers',1],['buy less',0]],
-   k:[['oat milk','"oat milk" OR "plant based milk"'],['surcharge','price OR pricing OR surcharge'],['customers','consumer* OR customer*']],
-   q:'("oat milk" OR "plant based milk") AND (price OR pricing OR surcharge) AND (consumer* OR customer*)'}];
+   k:[['oat milk','"plant based" OR "non dairy" OR soy OR oat','milk'],['surcharge','pric* OR surcharge OR "willingness to pay"'],['customers','consumer*']],
+   q:'("plant based" OR "non dairy" OR soy OR oat) AND milk AND (pric* OR surcharge OR "willingness to pay") AND consumer*'}];
  let cur=0,sel=new Set(),checks=0,solved=new Set(),first=null;
  function drawS(){host.innerHTML=SC.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===cur}" class="${solved.has(i)?'done':''}"><b>${s.n}${solved.has(i)?'<span class="sr"> (done)</span>':''}</b>${esc(s.t)}</button>`).join('')}
  function drawW(){const s=SC[cur];$('#scw').innerHTML=s.w.map((w,i)=>`<button type="button" class="wq" data-i="${i}" aria-pressed="${sel.has(i)}">${esc(w[0])}</button>`).join(' ')+'.'}
@@ -951,8 +951,8 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;drawS();reset();host.querySelector(`[data-i="${cur}"]`).focus()});
  $('#scw').addEventListener('click',e=>{const b=e.target.closest('.wq');if(!b)return;const i=+b.dataset.i;if(sel.has(i))sel.delete(i);else sel.add(i);drawW();$('#scw').querySelector(`[data-i="${i}"]`).focus()});
  $('#scchk').addEventListener('click',()=>{const s=SC[cur];checks++;const miss=s.w.filter((w,i)=>w[1]&&!sel.has(i)).length,extra=s.w.filter((w,i)=>!w[1]&&sel.has(i)).length;const fb=$('#scfb');
-  if(miss||extra){fb.innerHTML=`<span class="no">Not correct.</span> ${miss?miss+' key idea'+(miss>1?'s are':' is')+' still missing. ':''}${extra?extra+' selected word'+(extra>1?'s are not':' is not')+' needed for searching. ':''}Look for the product, the people, the place and the main action or issue.`;return}
-  fb.innerHTML='<span class="ok">✓ Correct.</span> Each key idea becomes a line in your search.';
+  if(miss||extra){fb.innerHTML=`<span class="no">Not correct.</span> ${miss?miss+' key idea'+(miss>1?'s are':' is')+' still missing. ':''}${extra?extra+' selected word'+(extra>1?'s are not':' is not')+' needed for searching. ':''}Look for the product, the people and the main action or issue.`;return}
+  fb.innerHTML='<span class="ok">✓ Correct.</span> Each key idea becomes a line in your search. A broad word such as consumer* finds more results than a narrow one such as “Gen Z”.';
   $('#sckl').innerHTML=s.k.map(k=>`<li><b>${esc(k[0])}</b> becomes <code>${esc(k[1])}</code>${k[2]?` and <code>${esc(k[2])}</code>`:''}</li>`).join('');$('#scq').textContent=s.q;$('#scout').hidden=false;
   G.log('scen'+cur,s.n+' search',s.q);if(first===null)first=checks===1;solved.add(cur);drawS();G.complete(8,first)});
  $('#scrst').addEventListener('click',()=>{reset();$('#scw').querySelector('.wq').focus()});
