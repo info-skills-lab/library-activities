@@ -4,7 +4,7 @@ MARK2012 embed codes (right panels, version 2)
 Before you start
 - Paste each code into the slide’s right panel (Source view).
 - Activity slides use height:100vh. Live page slides (2, 3, 5 and 7) use two codes pasted together, the black progress bar (46px) on top and the live page under it.
-- Three slides are new (6, 7 and 12). The other codes are unchanged, but slides 8 to 16 have moved down.
+- Two slides are new since the first version (6 and 7). The other codes are unchanged, but slides 8 to 15 have moved down.
 
 1. Welcome  [same]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=1" title="Welcome activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
@@ -43,18 +43,15 @@ Before you start
 11. Evaluating sources  [same code, was slide 9]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=9" title="Evaluating sources activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
 
-12. Sustainability claims and the SDGs  [NEW SLIDE]
-<iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=14" title="Sustainability claims activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
-
-13. Using AI responsibly  [same code, was slide 10]
+12. Using AI responsibly  [same code, was slide 10]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=10" title="Using AI responsibly activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
 
-14. Build a business research prompt  [same code, was slide 11]
+13. Build a business research prompt  [same code, was slide 11]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=11" title="Business research prompt activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
 
-15. Check your learning  [same code, was slide 12]
+14. Check your learning  [same code, was slide 12]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=12" title="Research log" style="display:block;width:100%;height:100vh;border:0;"></iframe>
 
-16. Your badges  [same code, was slide 13]
+15. Your badges  [same code, was slide 13]
 <iframe src="https://info-skills-lab.github.io/library-activities/marketing-research.html?part=13" title="Your badges activity" style="display:block;width:100%;height:100vh;border:0;"></iframe>
 

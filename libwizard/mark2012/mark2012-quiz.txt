@@ -2,7 +2,7 @@ MARK2012 Check your learning: LibWizard quiz
 ============================================
 
 How it's set up
-- Add these to slide 15 in LibWizard, in this order, with a Page Break between each.
+- Add these to slide 14 in LibWizard, in this order, with a Page Break between each.
 - Multiple choice questions: Radios. In Answer Properties, set the correct answer (✓) and tick Display correct/wrong messages.
 - To make every question compulsory, tick Required on each question.
 - Leave Require correct answer to continue unticked, so a wrong answer does not stop them.
@@ -10,8 +10,23 @@ How it's set up
 - Each question is tagged with its Digital Information Skills Framework area and source slide for your reference. Do not add the tags to LibWizard.
 
 
-QUESTIONS (10)
---------------
+PART A. CONFIDENCE (5 statements, not scored)
+--------------------------------------------
+
+Add as one Scale or Grid question before the quiz questions.
+
+How confident are you that you can do the following?
+(1 = Not at all confident, 5 = Very confident)
+
+   1. Break down a research question into keywords and use them to search a database.   [Identify]
+   2. Choose the right kind of source for the information I need.   [Identify]
+   3. Find industry reports and peer-reviewed research in Library databases.   [Discover]
+   4. Evaluate a source using the CRAAP test.   [Evaluate]
+   5. Use AI tools and the information I find responsibly.   [Use responsibly]
+
+
+PART B. QUESTIONS (10)
+----------------------
 
 1. Which words are the key concepts in "What are the key elements of a marketing strategy and a marketing plan, and how do the two differ?"
    a) marketing strategy, marketing plan, elements ✓
@@ -31,7 +46,7 @@ QUESTIONS (10)
    Wrong: That is incorrect. Look under Services in the top menu of the Library website.
    [Discover, Slide 2]
 
-3. In the Library collection, which filter helps you focus your results on one part of your topic?
+3. In the Library collection, which filter helps you focus your results on a specific part of your topic?
    a) Topics ✓
    b) Dates
    c) Resource types
@@ -40,7 +55,7 @@ QUESTIONS (10)
    Wrong: That is incorrect. Topics narrows your results to a more specific part of your search. Dates limits by year, and Resource types limits by format.
    [Discover, Slide 3]
 
-4. Which database is the best place to start for a report on an Australian industry?
+4. Which database is the best place to start for finding a report on an Australian industry?
    a) IBISWorld ✓
    b) Library collection
    c) A general search engine
@@ -76,7 +91,7 @@ QUESTIONS (10)
    Wrong: That is incorrect. OR joins words with the same meaning and finds more results. AND joins different ideas and finds fewer results.
    [Identify, Slides 4 and 10]
 
-8. Some articles in databases and the Library collection are peer reviewed. What does this mean?
+8. Some articles in databases and the Library collection are noted as being peer reviewed. What does this mean?
    a) Experts in the field checked the article before it was published ✓
    b) Other students rated the article
    c) The article was published in the last five years
@@ -101,4 +116,4 @@ QUESTIONS (10)
    d) Reword the figures so they do not need a source
    Correct: Correct. AI can produce figures that are incorrect or invented. Check them against a trusted source, such as a Library database.
    Wrong: That is incorrect. AI can produce figures that are incorrect or invented, so find and check the original source first.
-   [Use responsibly, Slide 13]
+   [Use responsibly, Slide 12]
