@@ -542,6 +542,19 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 .evfb dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}
 .evfb dt{font-weight:700}.evfb dd{margin:0}
 @media (max-width:640px){.evsrc{grid-template-columns:1fr}}
+
+/* ===== fit: scenario slide compact, and bring new content into view ===== */
+#p8 .lead{margin:0 0 8px;font-size:15px}
+#p8 .boxh{margin:8px 0 4px !important}
+#p8 .scen{gap:8px}
+#p8 .scen button{padding:8px 10px;font-size:14px;line-height:1.35}
+#p8 .scen button b{margin-bottom:2px}
+#p8 .qline{font-size:17px;line-height:1.9;padding:6px 12px}
+#p8 .wq{font-size:17px;padding:2px 6px}
+#p8 .row{margin-top:8px !important}
+#p8 .fb{margin:6px 0 0}
+#p8 .kl{margin:0 0 6px;font-size:14px}#p8 .kl li{padding:0}
+#p8 .out{padding:6px 12px}
 </style>
 </head>
 <body>
@@ -1136,6 +1149,13 @@ tidy();new MutationObserver(()=>{clearTimeout(window.__tdy);window.__tdy=setTime
   const nb=$('#ntab');if(nb)nb.addEventListener('click',()=>{let u=location.href;if(p===21){u='https://www.library.unsw.edu.au/';try{const q=new URL(new URLSearchParams(location.search).get('site')||'');if(q.protocol==='https:'&&/(^|\.)library\.unsw\.edu\.au$/.test(q.hostname))u=q.href}catch(e){}}const w=window.open(u,'lr'+p,'popup=yes,width=1280,height=860');if(w)G.addKid(w)})}}
  bindPops();G.init()})();
 
+
+/* ================= Bring new content into view ================= */
+(function(){const calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;let t=null;
+ function show(el){if(!el||!el.isConnected||el.closest('.modal')||el.closest('#gbar')||el.closest('#pb'))return;const r=el.getBoundingClientRect();if(!r.height)return;
+  const tall=r.height>window.innerHeight*0.8;if(tall&&r.top<window.innerHeight*0.6)return;if(r.bottom>window.innerHeight-8){clearTimeout(t);t=setTimeout(()=>{const last=el.lastElementChild&&el.lastElementChild.getBoundingClientRect().height?el:el;last.scrollIntoView({block:r.height>window.innerHeight*0.8?'start':'end',behavior:calm?'auto':'smooth'})},60)}}
+ const mo=new MutationObserver(ms=>{for(const m of ms){if(m.type==='attributes'){if(!m.target.hidden)show(m.target)}else{const live=m.target.nodeType===1?m.target.closest('[aria-live],#aiq'):m.target.parentElement&&m.target.parentElement.closest('[aria-live],#aiq');if(live&&live.textContent.trim())show(live)}}});
+ const main=document.querySelector('main');if(main)mo.observe(main,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['hidden']})})();
 </script>
 </body>
 </html>
