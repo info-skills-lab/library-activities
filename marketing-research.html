@@ -481,18 +481,79 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 .kl{margin:0 0 10px;padding-left:20px;font-size:15px}.kl li{padding:2px 0}
 .kl code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:var(--panel);border-radius:4px;padding:1px 5px}
 @media (max-width:640px){.scen{grid-template-columns:1fr}}
+
+/* ===== MARK2012 v2 ===== */
+.rq .q2{margin:8px 0 0;font-size:16px}
+/* IBISWorld search practice */
+.ibbar{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:999px;padding:6px 8px 6px 16px;background:var(--card)}
+.ibbar input{flex:1;min-width:0;font:inherit;font-size:16px;border:0;background:transparent;color:var(--ink);padding:8px 0}
+.ibbar input:focus{outline:none}.ibbar:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.ibbar .au{flex:none;font-weight:700;font-size:13px;border-left:2px solid var(--line);padding:4px 10px}
+.ibsug{border:2px solid var(--line);border-radius:12px;padding:6px 12px 12px;margin-top:10px;background:var(--card)}
+.ibsug .advh{margin:10px 0 6px}
+.ibl .opt{display:flex;gap:10px;align-items:center}
+.ibl .opt .ar{margin-left:auto;font-weight:700}
+.drawn{font-size:13px;color:var(--muted);margin:10px 0 0;font-style:italic}
+/* AI chat */
+.chat2{max-width:760px}
+.chat2 .chatb{padding:18px 18px 20px;gap:18px}
+.chat2 .cmsg{align-items:flex-start;gap:12px}
+.chat2 .who{display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 4px}
+.chat2 .cmsg.me .who{text-align:right}
+.chat2 .ubub{font-size:16px;padding:10px 14px;margin:0;max-width:100%}
+.chat2 .abub{font-size:16px;line-height:2.15;padding:14px 16px;max-width:100%;border-radius:14px 14px 14px 4px}
+.chat2 .hl{background:#fff3a0;border:0;border-bottom:3px solid #111;border-radius:3px;padding:2px 3px;font-weight:400}
+.chat2 .hl .nb{display:inline-block;vertical-align:baseline;line-height:1.5;font-size:12px;min-width:18px;text-align:center;background:#111;color:#ffe000;border-radius:999px;margin-left:5px;padding:0 4px}
+.chat2 .hl:hover{background:#ffe000}.chat2 .hl.sel{box-shadow:none;background:#ffe000;outline:3px solid #111;outline-offset:2px}
+.chat2 .hl.nx{outline:3px dashed #1a5fd1;outline-offset:3px}
+.chat2 .hl.dn{background:#d7f7e4;border-bottom-color:#1d7a3a}.chat2 .hl.dn .nb{background:#1d7a3a;color:#fff}
+.aichk{max-width:760px;margin-top:14px}
+/* prompt builder */
+.pnav2{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.pst{font:inherit;font-size:14px;font-weight:700;display:flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);padding:5px 12px 5px 6px;min-height:40px;cursor:pointer}
+.pst .pn{width:24px;height:24px;border-radius:50%;background:var(--yellow);color:#000;border:2px solid #111;display:grid;place-items:center;font-size:13px}
+.pst.done .pn{background:#111;color:#ffe000}
+.pst[aria-current="step"]{background:var(--yellow);color:#000;border-color:#000}
+.pcard{border:2px solid var(--ink);border-radius:12px;padding:14px;background:var(--card)}
+.pcard textarea{margin-top:8px}
+.pch2{display:grid;gap:6px;margin:0 0 12px}
+.pch2 .chip{text-align:left;white-space:normal;font-size:14px;border-radius:10px;padding:7px 12px}
+.ptips{margin-top:12px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.ptips summary{font-weight:700;cursor:pointer}
+/* SDG */
+.sdg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;align-items:start}
+.video{position:relative;width:100%;aspect-ratio:16/9;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reportlink{background:var(--soft);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:14px}
+.pairs{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:8px}
+.pairs>div{display:grid;gap:8px;align-content:start}
+.pair{font:inherit;font-size:15px;font-weight:500;text-align:left;border:2px solid var(--ink);border-radius:10px;background:var(--card);color:var(--ink);padding:8px 12px;min-height:44px;cursor:pointer}
+.pair[aria-pressed="true"]{background:var(--yellow);color:#000;border-color:#000}
+.pair.ok{background:#d7f7e4;color:#000;border-color:#1d7a3a}
+.sq{border:2px solid var(--ink);border-radius:12px;padding:12px 14px;margin-top:14px;background:var(--card)}
+.sq .qq{margin:4px 0 10px;font-size:17px;font-weight:500}
+.sq .opts{display:grid;gap:8px}.sq .opt{width:100%;text-align:left}
+@media (max-width:640px){.sdg2{grid-template-columns:1fr}}
+
+/* plan your evidence */
+.evsrc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.evsrc .opt{width:100%;text-align:left;min-height:44px}
+.evfb{margin-top:12px}
+.evfb dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:15px}
+.evfb dt{font-weight:700}.evfb dd{margin:0}
+@media (max-width:640px){.evsrc{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header class="top"><h1>MARK2012 Marketing Fundamentals - Library research skills</h1><p>Each section below is one right panel in the LibWizard tutorial (use ?part=N). Slides 2, 3 and 5 show a live Library page under the progress bar (part 21).</p></header>
-<nav class="toc" aria-label="Parts"><a href="?part=1">1 Welcome</a><a href="?part=4">4 Breaking down the question</a><a href="?part=6">6 IBISWorld</a><a href="?part=7">7 Business Source Premier</a><a href="?part=8">8 Consumer marketing scenarios</a><a href="?part=9">9 Evaluating sources</a><a href="?part=10">10 Using AI responsibly</a><a href="?part=11">11 Business research prompt</a><a href="?part=12">12 Check your learning</a><a href="?part=13">13 Your badges and help</a><a href="?part=21">21 Progress bar</a></nav>
+<nav class="toc" aria-label="Parts"><a href="?part=1">1 Welcome</a><a href="?part=4">4 Breaking down the question</a><a href="?part=15">15 Plan your evidence</a><a href="?part=6">6 IBISWorld</a><a href="?part=7">7 Business Source Premier</a><a href="?part=8">8 From scenario to search</a><a href="?part=9">9 Evaluating sources</a><a href="?part=14">14 Sustainability claims and the SDGs</a><a href="?part=10">10 Using AI responsibly</a><a href="?part=11">11 Business research prompt</a><a href="?part=12">12 Check your learning</a><a href="?part=13">13 Your badges and help</a><a href="?part=21">21 Progress bar</a></nav>
 <main>
 
 <section class="slide" id="p1" aria-labelledby="h1"><div class="in"><div class="sh"><h2 id="h1">Welcome</h2></div>
-<div class="rq"><div class="k">Your search examples</div><p class="q">The searches in this tutorial look at <span class="mark">plant-based milk</span> and <span class="mark">consumer marketing</span> scenarios.</p></div>
+<div class="rq"><div class="k">Your marketing scenario</div><p class="q">Plant-based milk is the marketing scenario used in every activity in this tutorial.</p><p class="q2">The activities include identifying keywords, searching Library databases, evaluating sources and using AI responsibly.</p></div>
 <p class="boxh" style="margin-top:14px">Where this tutorial takes you</p>
-<div class="stops" role="list"><div role="listitem"><b>Library</b> Library website and Library collection</div><div role="listitem"><b>Keywords</b> Break down the question</div><div role="listitem"><b>Databases</b> Subject guides, IBISWorld and Business Source Premier</div><div role="listitem"><b>Scenarios</b> Search for a consumer marketing scenario</div><div role="listitem"><b>Check it</b> Evaluate sources and use AI responsibly</div></div>
+<div class="stops" role="list"><div role="listitem"><b>Library</b> Library website and Library collection</div><div role="listitem"><b>Keywords</b> Break down the question and plan your evidence</div><div role="listitem"><b>Databases</b> Subject guides, IBISWorld and Business Source Premier</div><div role="listitem"><b>Search</b> Turn a scenario into a search</div><div role="listitem"><b>Check it</b> Evaluate sources, check sustainability claims and use AI responsibly</div></div>
 </div></section>
 
 <section class="slide" id="p4" aria-labelledby="h4"><div class="in"><div class="sh"><h2 id="h4">Breaking down the question</h2></div>
@@ -509,15 +570,29 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 </div>
 </div></section>
 
+<section class="slide" id="p15" aria-labelledby="h15"><div class="in"><div class="sh"><h2 id="h15">Plan your evidence</h2></div>
+<p class="lead">Different questions need different kinds of evidence. Read each research need, then select the best source to start with.</p>
+<div class="qcard"><div class="qtop2"><span class="pxh" id="evn"></span><span class="pips" id="evp" aria-hidden="true"></span></div><p class="qq" id="evq" tabindex="-1"></p></div>
+<div class="evsrc" id="evo" role="group" aria-label="Sources"></div>
+<div class="evfb" id="evf" aria-live="polite"></div>
+<div class="row" id="evx" hidden style="margin-top:12px"><button class="btn" type="button">Next research need</button></div>
+</div></section>
+
 <section class="slide" id="p6" aria-labelledby="h6"><div class="in"><div class="sh"><h2 id="h6">IBISWorld</h2></div>
-<div class="tabs" role="tablist"><button class="tab" role="tab" type="button" id="ibT1" aria-selected="true" aria-controls="ibP1">1 Find the report</button><button class="tab" role="tab" type="button" id="ibT2" aria-selected="false" aria-controls="ibP2">2 Find the chapter</button></div>
+<div class="tabs" role="tablist"><button class="tab" role="tab" type="button" id="ibT1" aria-selected="true" aria-controls="ibP1">1 Search IBISWorld</button><button class="tab" role="tab" type="button" id="ibT2" aria-selected="false" aria-controls="ibP2">2 Find the chapter</button></div>
 <div class="tabp" id="ibP1" role="tabpanel" aria-labelledby="ibT1">
-<p class="task">You need an industry report on <b>soy milk</b> in Australia. Type <b>soy milk</b>, select <b>Search</b>, then choose the report that fits.</p>
-<div class="mock"><div class="mockh"><span><b>IBISWorld</b> - industry search</span><span class="prac">Practice</span></div><div class="mockb">
- <div class="out"><label class="l" for="ibq">Search for an industry</label><input type="text" id="ibq" class="nlq" autocomplete="off"><button class="btn small" type="button" id="ibgo">Search</button></div>
+<p class="task">You need an industry report on <b>soy milk</b> in Australia. Type <b>soy milk</b> in the search bar. Suggestions appear as you type. Then select the suggestion that opens the right report.</p>
+<div class="mock"><div class="mockh"><span><b>IBISWorld</b> - home page search</span><span class="prac">Practice</span></div><div class="mockb">
+ <div class="ibbar"><span aria-hidden="true">🔍</span><label class="sr" for="ibq">Search IBISWorld for an industry</label><input type="text" id="ibq" autocomplete="off" placeholder="Search for an industry"><span class="au">AU<span class="sr">, Australia selected</span></span></div>
  <p class="fb" id="ibm" aria-live="polite"></p>
- <div id="ibres" hidden><p class="advh" id="ibrh" style="margin:12px 0 6px">Practice results. Which report fits?</p><div class="ibl" role="group" aria-labelledby="ibrh" id="ibl"></div><p class="fb" id="ibfb" aria-live="polite"></p></div>
+ <div class="ibsug" id="ibres" hidden>
+  <p class="advh" id="ibh1">Suggested searches</p><div class="ibl" role="group" aria-labelledby="ibh1" id="ibs1"></div>
+  <p class="advh" id="ibh2">Suggested results</p><div class="ibl" role="group" aria-labelledby="ibh2" id="ibl"></div>
+ </div>
+ <p class="fb" id="ibfb" aria-live="polite"></p>
+ <div class="row" id="iblive" hidden><button class="btn dark" type="button" id="ibown">Open IBISWorld and find this report yourself <span aria-hidden="true">↗</span><span class="sr"> (opens in a new window)</span></button></div>
 </div></div>
+<p class="drawn">This screen is drawn for teaching. It is not a screenshot, and the database itself will look different.</p>
 </div>
 <div class="tabp" id="ibP2" role="tabpanel" aria-labelledby="ibT2" hidden>
 <p class="lead">Read each research need, then select the report chapter that meets it.</p>
@@ -555,7 +630,7 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 </div>
 </div></section>
 
-<section class="slide" id="p8" aria-labelledby="h8"><div class="in"><div class="sh"><h2 id="h8">Consumer marketing scenarios</h2></div>
+<section class="slide" id="p8" aria-labelledby="h8"><div class="in"><div class="sh"><h2 id="h8">From scenario to search</h2></div>
 <p class="lead">Choose a scenario, select its key ideas, then run the search it builds.</p>
 <p class="boxh" id="scnh" style="margin:0 0 6px">1 Choose a scenario</p>
 <div class="scen" id="scn" role="group" aria-labelledby="scnh"></div>
@@ -575,26 +650,36 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 <p class="lead">Each source fails one part of the CRAAP test. Read each source, then select the part it fails.</p>
 <div class="craap" aria-label="The CRAAP test"><span><b>C</b>urrency</span><span><b>R</b>elevance</span><span><b>A</b>uthority</span><span><b>A</b>ccuracy</span><span><b>P</b>urpose</span></div>
 <div class="scards" id="ev"></div><p class="small" id="m7" aria-live="polite"></p>
-<p class="small">Practice sources, made up for this activity.</p>
+<p class="small">Practice sources, invented for this activity.</p>
+</div></section>
+
+<section class="slide" id="p14" aria-labelledby="h14"><div class="in"><div class="sh"><h2 id="h14">Sustainability claims and the SDGs</h2></div>
+<p class="lead">Match each goal to its name, then answer three questions about checking a sustainability claim.</p>
+<div class="sdg2"><div><div class="video"><iframe src="https://www.youtube.com/embed/0XTBYMfZyrM" title="Video: introduction to the 17 Sustainable Development Goals" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="small" style="margin:6px 0 0">Video not playing? <a href="https://www.youtube.com/watch?v=0XTBYMfZyrM" target="_blank" rel="noopener">Watch it on YouTube<span class="sr"> (opens in a new window)</span></a>.</p>
+<p class="reportlink"><span aria-hidden="true">📄 </span><a href="https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf" target="_blank" rel="noopener">The Sustainable Development Goals Report 2026<span class="sr"> (opens in a new window)</span></a> (United Nations, PDF)</p></div>
+<div><p class="boxh" id="sdgh" style="margin:0 0 6px">1 Match the goals. Select a number, then its name.</p>
+<div class="pairs" role="group" aria-labelledby="sdgh"><div id="sdgn"></div><div id="sdgt"></div></div><p class="fb" id="sdgfb" aria-live="polite"></p>
+<div class="sq" id="sdgq" hidden><span class="pxh" id="sdgqn"></span><p class="qq" id="sdgqq" tabindex="-1"></p><div class="opts" id="sdgqo"></div><p class="fb" id="sdgqf" aria-live="polite"></p><div class="row" id="sdgqx" hidden><button class="btn" type="button">Next question</button></div></div></div></div>
 </div></section>
 
 <section class="slide" id="p10" aria-labelledby="h10"><div class="in"><div class="sh"><h2 id="h10">Using AI responsibly</h2></div>
 <div class="tabs" role="tablist"><button class="tab" role="tab" type="button" id="ait1" aria-selected="true" aria-controls="aip1">1 AI at UNSW</button><button class="tab" role="tab" type="button" id="ait2" aria-selected="false" aria-controls="aip2">2 Check the output</button></div>
-<div class="tabp" id="aip1" role="tabpanel" aria-labelledby="ait1"><p class="lead">Do or don’t? Pick one for each.</p><div class="scards g3" id="ai"></div><p class="small" id="m8" aria-live="polite"></p></div>
-<div class="tabp" id="aip2" role="tabpanel" aria-labelledby="ait2" hidden><p class="aistrip"><span aria-hidden="true">👆 </span>4 parts of the AI answer need checking. Select number 1 to start, then choose the check each part needs.</p>
-<div class="lay2"><div class="chatui" role="group" aria-label="Practice AI chat">
- <div class="chath"><span class="cav" aria-hidden="true">✦</span><span><b>AI assistant</b><span class="cst">Practice chat</span></span><span class="prac">Practice</span></div>
+<div class="tabp" id="aip1" role="tabpanel" aria-labelledby="ait1"><p class="lead">Do or do not? Pick one for each.</p><div class="scards g3" id="ai"></div><p class="small" id="m8" aria-live="polite"></p></div>
+<div class="tabp" id="aip2" role="tabpanel" aria-labelledby="ait2" hidden><p class="aistrip">4 parts of the AI answer need checking. Select number 1 to start, then choose the check each part needs.</p>
+<div class="chatui chat2" role="group" aria-label="Practice AI chat">
+ <div class="chath"><span class="cav" aria-hidden="true">✦</span><span><b>AI assistant</b><span class="cst">Practice chat, invented for this activity</span></span><span class="prac">Practice</span></div>
  <div class="chatb">
-  <div class="cmsg me"><p class="ubub">What do Australian consumers think about plant-based milk?</p><span class="cav you" aria-hidden="true">You</span></div>
-  <div class="cmsg"><span class="cav" aria-hidden="true">✦</span><p class="abub">Australian consumers have embraced plant-based milk. <span class="hl nx" role="button" tabindex="0" data-h="0"><span class="tx">Plant-based milk now outsells dairy milk in Australia</span><sup class="nb"><span class="sr">, part </span>1</sup></span>, according to recent research. <span class="hl" role="button" tabindex="0" data-h="1"><span class="tx">Nguyen and Clarke (2024), “The oat boom”, Journal of Beverage Marketing</span><sup class="nb"><span class="sr">, part </span>2</sup></span> found that taste is the main driver. <span class="hl" role="button" tabindex="0" data-h="2"><span class="tx">Young people all prefer oat milk</span><sup class="nb"><span class="sr">, part </span>3</sup></span>. <span class="hl" role="button" tabindex="0" data-h="3"><span class="tx">This is based on information up to 2023</span><sup class="nb"><span class="sr">, part </span>4</sup></span>.</p></div>
+  <div class="cmsg me"><div><span class="who">You asked</span><p class="ubub">What do Australian consumers think about plant-based milk?</p></div><span class="cav you" aria-hidden="true">You</span></div>
+  <div class="cmsg"><span class="cav" aria-hidden="true">✦</span><div><span class="who">AI assistant answered</span><p class="abub">Many Australian consumers now buy plant-based milk. <span class="hl nx" role="button" tabindex="0" data-h="0"><span class="tx">Plant-based milk now outsells dairy milk in Australia</span><sup class="nb"><span class="sr">, part </span>1</sup></span>, according to recent research. <span class="hl" role="button" tabindex="0" data-h="1"><span class="tx">Nguyen and Clarke (2024), “The oat boom”, Journal of Beverage Marketing</span><sup class="nb"><span class="sr">, part </span>2</sup></span> found that taste is the main reason. <span class="hl" role="button" tabindex="0" data-h="2"><span class="tx">Young people all prefer oat milk</span><sup class="nb"><span class="sr">, part </span>3</sup></span>. <span class="hl" role="button" tabindex="0" data-h="3"><span class="tx">This is based on information up to 2023</span><sup class="nb"><span class="sr">, part </span>4</sup></span>.</p></div></div>
  </div>
- <div class="chatin" aria-hidden="true"><span>Message AI assistant…</span><span class="csend">➤</span></div>
- <p class="small" style="margin:6px 12px 10px">Practice AI answer, made up for this activity. The reference is invented on purpose.</p></div>
- <div><div class="box" id="aiq"><p style="margin:0"><b>← Start with part 1</b> in the AI answer.</p></div><p class="small" id="m9" aria-live="polite">0 of 4 checked</p></div></div></div>
+</div>
+<div class="aichk"><div class="box" id="aiq"><p style="margin:0"><b>Start with part 1</b> in the AI answer.</p></div><p class="small" id="m9" aria-live="polite">0 of 4 checked</p>
+<p class="small">The reference in this practice answer is invented on purpose.</p></div></div>
 </div></section>
 
 <section class="slide" id="p11" aria-labelledby="h11"><div class="in"><div class="sh"><h2 id="h11">Build a business research prompt</h2></div>
-<p class="lead">Fill in the five steps to build a prompt for industry research. Each number turns into a tick when done.</p>
+<p class="lead">Build a prompt for industry research, one step at a time. Each number changes to a tick when the step is done.</p>
 <div id="pb"></div>
 </div></section>
 
@@ -605,7 +690,7 @@ label.f{display:block;font-size:14px;font-weight:500;margin:0 0 4px}
 
 <section class="slide" id="p13" aria-labelledby="h13"><div class="in"><div class="sh"><h2 id="h13">Your badges</h2></div>
 <div id="wall"></div>
-<div class="box" style="margin-top:14px"><p class="boxh">We’re here to help</p><p style="margin:0 0 8px">Stuck on a search? Ask the Library using Chat on the Library website, or explore the Business subject guide.</p><div class="row"><a class="btn" href="https://www.library.unsw.edu.au/" target="_blank" rel="noopener">Library website<span class="sr"> (opens in a new window)</span></a><a class="btn ghost" href="https://subjectguides.library.unsw.edu.au/business" target="_blank" rel="noopener">Business subject guide<span class="sr"> (opens in a new window)</span></a></div></div>
+<div class="box" style="margin-top:14px"><p class="boxh">We are here to help</p><p style="margin:0 0 8px">Need help with a search? Ask the Library using Chat on the Library website, or explore the Business subject guide.</p><div class="row"><a class="btn" href="https://www.library.unsw.edu.au/" target="_blank" rel="noopener">Library website<span class="sr"> (opens in a new window)</span></a><a class="btn ghost" href="https://subjectguides.library.unsw.edu.au/business" target="_blank" rel="noopener">Business subject guide<span class="sr"> (opens in a new window)</span></a></div></div>
 </div></section>
 
 <section class="barpage" id="p21" aria-label="Tutorial progress"><div class="in"></div></section>
@@ -623,10 +708,10 @@ const openWin=(u,n)=>{try{window.open(u,n||'_blank','noopener')}catch(e){}};
 
 
 
-const BADGEIMG={"b1": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADmElEQVR42u2bvW4TQRDH96wVBbJkDtLQYPd5gNBQRKkQj5G3CKJC4S38GIgqokgTHoA+oUmDbEWKKGhCEY/ZrHdmZ/brfHc7kiX7Pvbjt/Ofndv1NS9ezVW1R9NdN2C9bI7ge3v68GOUMAwIH4xjnULRXUNoTx8+2TDWy6YTIE3JmLEBsQPBcd1npdTX0l5SBIbpDTYE8IZNx20gqiSUrDBISVx9VOrnl8cfh2f/vxNQcgPJAsMbF8zOH56p9u35Ew+xgZSSTnIYVFywQTg6vFNeSekkg8GKCw4QL1+/2163ur3sFEo0DGlccEGwDYOCSCdZPImCgUkCiwsAATorqKdIPAmC4ZUEERds+3ZxoZRS6v3JiQhIDumIYHCyRywumN4AACgz4Zj354TCghEbF6AjHAgcILniiRcGOVVaIMy4YAdDKQgMiGTWkcYTEgaAkMQFFwgXDCxGuKDBtfYMFCIdCggKwwWCmy/4vMIE8ez5G6WUUn///CKhYEACoKBAtCB4svOF+7sbb6cAgg8KVvZ0Nt+JJ9AmE8pmOYDVx4lIwJu4gIG4v7vZNtbVKQyEC4otIxuqCRzaAu3hdj4chiENs2IbQgqjYJmQXfVC20KA8GEYj9jUCKU0XyKWejDEMikFogsLkslQLVom44ThkMnQTKeUCTWd+q6TBFG4n5p1RicTCdS0nrGVyTmdqX5fFAHRHl/X2SQndJ1LJjlGLrfnZd1rXf92A2kPFuQ57N72YKHa4+tsQCaqWoVRYVQYFcb+zSYwM0jPUed7ObWWykSrTCqM/Bmu7kMje+EZ5t5FjvUFn6WuL9ozprP5k4Xh0kBcg1IUBmznwd4JNKb0arkLArXVmFwm62Wzrcj+B850Nk82SlIQq9vLKBAiz8B2qKR/SUplK2LJL3R7UXO9oe/GAaRTFravxh3MbEkXtpIF5+DjO+66ppcPahgI8yEMfmPHqXtHk46XBtGbZ5MSIHoDg1pNHwUMu/MlgOjSHbI7Be6PHXcBySUZndO1pecwANxyO4PhGkWXJ1DXU+Vg0y8nnoQC06EgsJxAkkOE5BYcrwqV0iS3JPY9t8gaMzhyiMktJHLrfGp1ycWcSbgNpWKEqxys3uIwUuUEseXE5iI6dPRT5AQh5fhmjphcRMfKgZMTULlCTDmpcxH5KxYDNhaMPq9ySYz1WtaA+hv2WpYFZBAW9cLe2Kz+JaHCqDAqjAqjwqgwkto/IIOtkDCzIkMAAAAASUVORK5CYII=", "b2": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADwUlEQVR42u2csW7bMBCGaUPwYBhwnRYIsth5gO6dMnTy4DfI0jfI2iHoVHTo2jfo0jfI4KmDp+59gMSLYaCwESDw4KmDTZei70geeSIllTdZCkVRn/77eSaTdF69nogchyhSD2A7vXwnP4/m61//JQwFwkw5lxRKkRrCaL7+pMPYTi+TAOnE9IwjiDMIQLvPQoiH2CqJAkNVgw5BquH44DoQERNKpTCMKfH9ixA/vh0Obu/+fTZAqRpIJTCsvqA+/O2dGH24LylEBxIrddhhmHxBBwE88Fl/MVOHDYaTLwAgLq5uTu02q0VSKMEwqL4AQdADg4KkDpufBMHAUgLzBQzCy/OTGAwnIBAClGCVeMGwpgTiCzqIl+en0rEOJHbqkGC4VI82X8BA1AGKEwxOXzBBsEHxSB2Sn1hhGKdKDYTNF3wDg2JTCdVPjDAkCE5f4ALimzomICgMCESoL+x3SxKAXn9cBRQUSEEwz0p8wRT73fIMiOxbhXJxdSM2q8VpTCqU43JABesZii+EpAT0xqkK0msTORYJBVIJHwwlNaryBWpgKjmkx4IMxB2G8hUbGhDFDzjb9vpjEIpPdKlpEgqCOzjv7ZUmWMw/vo0OY/r1N1tf3dA0qUNwqSMoTdoWXc40aXoUqdLElOspvMer6BLze7abb39el0vn948NUYZDmnA5O+cMkSxNKPLmShNOcEl34VOnRdjU2vJIpoxUM0ZWRoaRYWQYGUaGAYdtTTXq1Nrrj8V+t0xWRteuzpBvJ+YSIJciWGAMhpOzlXHuATbKM0JXpDliMJywjAOEof4KMxSb1aK0I841GA4IcmymPRPs+Qqk4czQ0eEb53wtNqtFaUNJDizGphLl1xW0mMk2+p5raeMZ23VvY0Cb0IVNAW0MbCO68Lmo4YrgmVq3fx7LsN5cn87Lz/oxdI16Th5D1+vX6veknK+kzsAeGoMH/RwC4HI/W7+ufdb+uwmkgtqX47rEbW/VtT2mFuh6rF/K/aKnCbU95BNYe6xf6vhq/RU+JOdrkSaYPG2O7/LmbLMR10xChmGTuGt7/Tx27Ho9l6qC6wzXWsDl7WHtKTVIlDrDJGmXOd9mcqb2VKX6mmht10BTGGlBGRw2h7uc961VfPrxrTW8DRSTvasfUORLfVBq/8nTBDNBrvLc1n+wgbq8LYo01TfoU0rb7ktVSBFqaNRawlRjuNQq1BqEzTPavNpFgtHGVS5bnP0lkm11vEXxYFwd14C0OqA/zerkf0DUgHI8w8gwMowMI8PIMJoZfwFP6c07PTPE7wAAAABJRU5ErkJggg==", "b3": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAELElEQVR42u2bsW7bMBCGGUPwYARI7WbJYmfOC3jSExToC+QJbGTN0qBTES9dC/cJ+gIF+gSe/AKZYy9eAhsGDA+eOkRUaZpHHskjKbk6wIhsXSjep7uflChdfPg4YI29W5a6A5u7pyHf7r48z1P25SJVZggQPgk//0kJJUsNofvy/FXYV/5NASRqZhQgTiAo/L6lyJIoMMRskCHwbCgCl4FELZ2gMLQl8eM3Y9MivvHw37YGSmggQWAYdUEMfjxk3YfPRxkiA4lVOuQwdLogg1AEfNJezNIhg4HSBQWI3k1e+q1Xs6RQvGHY6oIKgmwQFKB0yPTECwZUEpAuQBB22wW7vBoogVhA8c4SJxjGkgB0QQax2y6OvstAYpeOFQzM7NGkCxCIKkBBwaDUBR0EExSH0rHSEyMM7VApgTDpgqtBUExZYqsnWhgchK8uHPZL8BjtTr/c1vmpALuUjg4ICEMFwlYXxLRmjLHN91/v//N4r89GjR8BFBBIZiGeVrrAzzIPTBWsHLDsq/Jbr2as3ekflU7vJmfr1azskwiluB2AirFlVbyFLkAgdtvFkTaoQEBgTL7yflmDejd52R9s8O4whNIQDyxDOOyX2tr3mu0WQPgxZPhi31yA4GFM1boDQcBkhQ8QUXBVUMLf9hsPGXvQD5ehIEACe9gvj0YkH3MqE9l0Ylkn8y4TG5t9+UnqL2pIXBg8O5BqLwfFAxO3QwCMoxmaMjFZPhk5BZhPRlFhkJWJaVapg1M/zTCUSQqzOQHRRhM+tFF3Dmvxh9Yp3Y1oGx0wlRQVCPsyIQBALYiUU/9WzHTmIDACGnMUcZuOe5jNCCJnUazRp8UqaPlkVH6gLOFiTakZZJnR7vTZYb9k3cd70muUmHOSIJkReogNkRXkmsE7xzMEc+2CAafyoQYRLDPanf5JZ01BQ/vl31Vt12I0kZcBoIBFvQk9sarEaAIFxH837T+reQYmsJiBk2eGaoG4zuZdJlUAcnk1IOmHU5nw5Ty+dsI7QnG73vdE6JYayTNjc/dUHkheS6U6Qy4g1quZFwirzIBWqGQgsWytuXR3XV60fiTBlXoKExaiUY8kZIbG5mJZcCiu5GOa8FA++mGVFoLunDdm3aG3V+X3zdtr+cH6yT4OWWK8bxl8BqoKuHt9e/RXG8T1bfnxBZIcBg/CFHjoQCt1bYKFdvYwMOVQBSCVuweKBVf7q1aVqNpoSWhQWcyzDI0iWL/KZ4Zc4zwAVe2r9kH+pnYg/+SZIXZETH1VB+XSgPxN7ej8z0ZAUxpJZkAih/k9RPvJy0SVptj0dh1usbPb6GWSasJEedwsRMdMI4RPOUBDMUWGZBQAbOYIvv6mdqLDqNPdrqAw6nCXy9XQby+K76rVzOhe2FMAqZWRv8r5v1gzHW9gNDAaGA2MBkYDg9T+Aufm9RciZmELAAAAAElFTkSuQmCC", "b4": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADgklEQVR42u2cvW7bMBDHZYPoUBhwnAQIslR+gcyeAqNTUPg5OsRP0KVTFj9BO/Q5gqJTUXjK7BdwuhgFChsBgg6dOsRUqTOP5ImfknmLLVGWyJ/v/rwjnfROzsoi24ux2B24+rCe8PerxfghZl96sTxDgDATTt/HhMJiQ1gtxh+Ftuo1BpCgnrEHcQBBct1dDC8JAkP0BgiBe8N+4BBI0NDxCkMVEp+/rotPP17ez6dF9V4FxTcQLzB0uiAOfj4titt345qHQCChQsc5DJUuQBCSAR/cL2ToOINhogsyEKeX19V1280yKhRrGFRdkEGAhkFBQseZnljBwEIC0wUMwvPTYzEYllIgBCjWXtIIhi4kMF2AIJ6fHmvHEEjo0CHBMMkedbqAgUgBihEMl7qggqCD0iB0SHqihaGaKiEInS40NQyKzkuoeqKEwUFQ84UIxZ9x6KiAoDBkIFS6kIIZQkGBMOqDMF3grrv7vQ42+NH5/z5sN8uqTyKU/XKA0f36lIdzXTBJnELb6eV11Z+m3sooIHho6PKF2FA4EFnYOIEhlti+QHC3h6YLPd4HWX7ibdlvPi2K24Vfj9h9rwMZvQ2nQf0mYdJV69uGSZfMKkxC6kJSMFyGydXD+3piNPnSLs+IHSbQo3x4Ejnpimm7m4tid3ORZ5NWh4lMKFMQSWeziU0VmVJ160Qzum4ZRoaRYWQYGUaKUys2napqEdX6xejbr3bCwBIsVeLVtC1ZGFiJ7stevX6THgzeqb9/frYOghMYg2F5sA7qo5OtmU1sV6Rd2GBYOukHA4XVxORDfPeM71HwjoTeP6H+dEE2TnGrkYELZqaV6GoxLrabZW1DKSQUys8VgM3geDiQ3slZie62H4OJm9FMtQbRdYNJIaNkjh3ziHgZqJiMiW38vCzDlLX5TOq81iYQwOh8XL3C8+LAZe3Yca5a2+gZroquUKvqUWBg+uHq+hwmqXtGqFkgeRjY4OF52+OgMLB8AcsLqOepeQe8Fpt6Vc+z8gxsnpfdHMsXsOupeYcMANU7WyOgMbXFSjOoAhlaUKnPYyG/xdDfeuvDhJpUiWJpW7cwG3dTVaamM5NshjC5BxRyGQhq/1hTV9PdmJIfUNqa5i+NPeOYVruUMI5hlQuz6i+RTFfHO2j3tdVxITwmx0ZC3Dfp5X9AlNczMowMI8PIMDKMDMOT/QMC2lbxuD6DTAAAAABJRU5ErkJggg==", "b5": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEQ0lEQVR42u2bv2vbQBTHX4zoUAJuUmHIEgVi8OSOMWnx0rGBDh1NM3ToXMjeqXuhc4cMKfkP2n/AFOOungwOVFkMxTgEQoZMHeoTp/P91rs7ydWDEEuRL3cfvx/fd7K2njxNoLZ/FoWeQDK87JHXaX8wDjmXrVCeQUE4oU5/DwklCg0h7Q8+Un/LfocA4tUzViDWIHCu+xTCS7zAoL2BhUC8YbVwFojX0HEKQxYSX6Y/4fOfFAAAzlpJ9loGxTUQJzBUeYFe/FkrgQ+dFzkPYYH4Ch10GLK8wILgLHhtPJ+hgwZDJy/wQOzu9bPrlvNhUCiFYZjmBR4E1kRQBKGDlk8KwRCFhCgviCDc3aaw3Uy4QAygFPYSKxiqkBDlBRbE3W2aO2aB+A4dIxiqKsF+Yqb26PF+UChaMHTzApnUzeK3EYSd+GANCA+KRegY5RMlDFmpZBMkyQu2MMa/RtA7Os4BkUFReYlpPpHCICBM9UIRGACgBcQ2dGRAhDB4IFR6gUyuKAwRECQoQiCRQfI01gum1js6zh0/3F+vASEViIZCPggyJxqKSWJvmEyW5AVsEKaexCvLu3v9bD62VS0yAUFCQ6UXiH399kM57vu3r4RA6CojA8J6CQHCCxsUGHSLrQOCXqhr40GxMeMw0QVRRbMKEx9GQuTh/lqoVIPBsAGhkzN4YaXKFbwq4xVGVk0sFmcjy2XJL+0PnABplCVMRCDS/iD7Yf/OCyEvMHzlC7JQAmC6mMHN82cwXcxyUFwAcRomqpzB5ggaxHQxW7t+uphBJ25nGgJj28BbNcHQGa3Xb7hAXFjpwkTkFSwUtrp4DxPf1t1/mVeV3Xcwmpw7+3+NMsPYbiZwNbmAq8kFAIBTEKWEkQwvs5wwmpzDYfdU+R4svVFaz6CT5GH3NPOKTtzOVZ2N8wzSvrMaohO3YTkfwnI+hE7czoEI2pv4ALITH+Q0hKrqYDdtTmCoGi2d8iqCQYcGdm9S2tKqygfBu1ZfWV0kqFztY1RCdPkAUBnR5dsKwSi6AbtRMMoCZLuZoMzDKmeQ23nkHgWZiO/dctNbjeieQQsi+isCmJ+QDQiiVG1BGHmGqO6zQHzZUrKHYduzGH8lwWVv4Eq46X4lIVIMNqbDgkDB7hZdbQVQILS+rBJp0B2vBj6RdZxsXyK6kSy6nn2PaBzV+LJ1eFGg7ILIsWhyvOvp98nGIedpKEUbw1qBuvIMnnvbnDcdv5QweG6uGyZFxi9to8ZLjpjmenz0Fp79BGWVQ7VY3rWuPSTCAMA7tgkREQCT46AwRCXR5rxuaKj0SinCBMPDbBMxRvgE0RmuE2FpdIaLUomlV4LIcexSKQuTjZHjGIvA1B+Ry4ViubGqcmB5iDOdgaUbdPVKsJxRpd0upzCqsMtla9pPL9LPqlXM8B7Y4wCplKE/yvm/WL3tV8OoYdQwahg1jBoGqv0FM7T43ROlDd8AAAAASUVORK5CYII=", "b6": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADcElEQVR42u2bsW7bMBCGmcDoUBhQnXbJUgudu3nolClT0afp0iXoVHTJ0qcpOmXK1MFb50LukiWwIcDo0KlDQoE58UgeeTrRFg8IYCsERX26/78TBZ+8eLlUJR5iNvYCqnXzTn9uV/XPScIwIHwwjo0KZTY2hHZVf4YwqnUzCpATSc94BNGDYBn3RSn1XTpLRGCY2QAh6Gx4vHAIRElCGRSGSxLXvxv1dffw+Wqhus8uKEMDGQSGzxfMi79aKPXpTf0kQyAQKemww3D5AgRhueDefJLSYYMR4gs2EGfnF9247d3tqFCSYVB9wQYBBgYFkQ6bnyTBwCSB+QIGYd9u1LxaWoEQoCRnSRQMnyQwX4Ag9u3myXcIRFo6JBgh3aPPFzAQOUAJgsHpCy4IPigR0iH5iReGq1RCEKYvmAtPiWfPX6NQfFlC9RMnDA0ixhc4YXBKxwUEhWEDQfEFvdBvv5poEB/f1h0MRj9BgZwSzLPnC+2qVmfnF94qwRn7dtObX59fr8nX1bLsZ5i+EFIqzTtsBswW8/+hmQR7E1Oe7aomQSDDMKUhmQk+IFA6HZQIIMEyMR+xcwDhk05MnFJlkhsIzoiSCTV8PpBScTgjWSaTzIyumggv8N/fP6TmLHuZpJTWHzc3zrnfX14WmYzqGbZqMlnPGLuamHLwSafIRLqajBlDZUO0Z5TMYIghnlonLZOsDLTIhCkO5UGtVJMikwKjwMjKM2CPkVJSseDYy0iGMa+W6D4o1wIPSia2N1zSMa+WLOuIygz9Ok+/o9ALkd4tp75qZM+Mat10J4Ivl7nuUAyI7d1tEghSZsB3mPBOSMfWsVGMrZUFRizpnCIE0Ixzslwj9GZGV5PdfdP9+Y7bxsCxqfPYjotUk919oxav6t537DgcYwZ1nuzb8ZCF2i4y9kZgc6eCG/0R3rw4mA0UqBywRWHYFoot3gXGJrdsZDLEwjikKZIZ8M7ohWHHj/4RPiS9sWMmvJA5sPG+72IwbBngK62+8b7STfGPGDCsfQbX+NB5QuGKGii3mXL1DaPIJKTeUyHZ5hnaoFkMNETHIQ1VzHk5gQy2O35oZTW7dtwHkTJWtOmi9AHUPiO2jxDrM45ht4sFxiHvclEi6GdZR3S9cT/LAkCOIpJ+sDe1KG/hC4wCo8AoMAqMAoM1/gMBQbKLLCyp3wAAAABJRU5ErkJggg==", "b7": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEEklEQVR42u2bsXIaMRCGZeaGgvGME5PGDaRw6/oqV5R5Ab+AC/MOqfIOScEL5AVSpqKipk1h3NA4eJhhXKRKEXQj1ru6XWlPOsht47tDFtJ3/79adHD2bjg2XfyLIvcAbhb3pT1elrNFzrGc5VKGA+GTc/lHTihFbgjLcvbZea36mwNIUmXsQbyBgLT7kkMlSWC4aoAQrBr2E4dAklqnURg+S3z79d18/f3TGGPMdDipjn1QmgbSCIy6vOBOfjqcmIfruwOFQCCprKMOw5cXIAhkwm/6S2kdNRicvICBuLy6rdpt1vOsUKJhSPMCBgEGBYWwjlo+iYJBWYLKCxSE3XZlzi/GKBABlGiVBMGoswSVFyCI3XZ1cA6BpLaOCAaneqzLCxSINkBhwdDMCz4IdVACrCPKJ7UwfEslBFGXF7D48/pUHfcHIxGUOpVI84kXhgWhmRcgACogGC3r+ICQMDAQMXkBA+AqC7urGBgFKCSQQpA8xXkBA4ABtcdUHnD72SFQLq9uzWY9r9q7/ey3A/T3M9y8QFmCAoBNHvuQVveJ1va/eX06eH97bKFgKlGD4Q6akxeoT6VcEBww9n2hSmwbKZAetyE1aGqVkICYDidoH1x577Yr0ZIdDQMbdN0AuCAw0BYEF4hG9EJsIm0fCuLl+TEpkGib1LWX2gSCSBlRNtFWBwTx/sNHsn44epssy1lrQSS1iZ2srVPaBiKZTZblzLw8Px4kxLaBSGYTd5IuEAu3DSCS2MSdHATycH3XGhBim8QEBgQunxIQ1N5Hq2D4BgmBuBbigmiyAGtMGdSgIRAJiJOxCQVEAsICbsIijcGwg/VJ+mZx3xpFNK4MDpAQ2zWlimQ2iQWSAkTjMNzBhwBZlrNkIJIooz8YHViGC8VtlwKEMQm/4NYfjKrNXGwXm1JQKhBJYbgTw6DkhKBiE+yBjtQ6mCVygFBRxvnFOHhnWmvSoTdFBYZ9nGefUdjBaGzXx0LwPWpUt4lbObpfEbCD07pLUhCb9TwKhEgZ1JIIgaSKjedJfmiRV3DVcOzBAVRodtbW4N5MlToD7ljB7T14zd3csedUH75+YMBNo+RLK5wcdZ1q5wNgIVH9xE6+FZs7MaENQFUZUOIxg5X2o/W+qjlDaoc6sNz/P3mbYMnUl6xbZRNqFaDsw7GVqxBfe98KlC1nSF+jAFDnnPZZlRFTQ2jVIpStQkEVoSBiaghJP/AaR22hSbynlfSa6CdmZcq2tHKyfUgNQamJW7Jnh6E1QKrm8NkkVkm9JtWgsUxL+pa2V1FGSAmOTVRac3BqixiFFBp2qKsVpLWItB+uldRgnMJulwqMY97lkgTrZ1knNN+wn2UBICcRUT/Y+9+i1yHoYHQwOhgdjA5GB0Mz/gKIT5++CRGPygAAAABJRU5ErkJggg==", "b8": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADv0lEQVR42u2bv27bMBDGGUHoUARInQYostQCOmboVHTKlKEw8gRZCr9Ip75I0KVPEBgZMnkyOnXoWMDxYhQoHAQwPHjqEJ96ofnvqCMpy7wlsqRQ1E/3fSRF6uDV677I8RRl6gpcD6YfYXs4qiYp63KQKjMQhEu0+yYllDI1hOGo+oKO1X9TAImaGRsQWxAU531NkSVRYOBskCFANmxuXAYSVTpBYZgk8ePbVPz6/rR9diXqbROU0ECCwLD5Ar75syshPnyunmWIDCSWdNhhmHxBBqG44a3yYkqHDYaLL6hAHJ+e1+ct5uOkUBrDoPqCCoIcOiga6bD5SSMYOknofEGXCTjgOD4Wy0+8YNgkofMFGwhVxsSUDgmGS+/R5gvyTT58elPv693+ES9evhWHR31n6XBCcYLB6QvLx3shhBDr1UwLA0KG4iEdkp9YYZiaShmEyhdkCBAAQw4MwwbFliVUPzHCABC+vqCCYAKiAqED4isdExAtDBUIqi+YQMhQTCCYoWiBlATzJPtCiICyMZTj03OxmI/rOmEom9cB/O8zsC+YJKHzA1t2kKAogECWDEeVMkvYYGBpmHwBbmp0dxcsOwYXF2K9momlQjpQNx8gheuJeIidEoSq/OXjPYs0C6pMYnlDivCSCTWlQ2QDtRWKIpMYILjLYmtNxMj/Yu9/Pze0n+8qr3NCRRFaJrsUQWXSWRiq1qRrUcaUiYv+Y3pElgmXTDj6Bp2QyT4AKUSOeJnh25tMkVE7nRmc45JkmdFWHylCPKnQg6pQ5ZchUne9mgUHwi2RYDKBivq8C40NIJpnhK58bk3aCkM1obPXY5M2ADk86rPUw8szYDoP5iigIrHfllOnGtkz43owrS8kLzjhekI+IBbzcSMQpMyQZ6hgW55z1a3I4Y7FarZ1TZclCqbwXpJguqDvk6GENLtuO95sSYIMZHMBJyiUmW+fgPK5F6uUDk9gglf7Yygq6bhCePj7//96J5V2n0+mULKB7BlQmAqKak2ECwh8s/C7d1JtHfOQjPcCt5J40S0oOEtiB/fSx9KzEhO5mTV9P2KTCYOHsCyKLRs+Ga2f2EKWSQMIJF8IOmqVpHOZoDfO9h1Kq0atkCGcEmrN+wwXieDf1FZkZ2Ho+hC2/oZvv6O1MHT9Ct3+VFnSKs/YS5k0kVUnYFD7FXsvk1RNatKmFT99l1amU62Jrl+hu8lURhoMRoy3XTsBI8VwniNYP//Grwh3bZDGDgMBiRKt/Ra+C5EnnjOMDCPDyDAyjAyDNf4BhlWt2oicmOMAAAAASUVORK5CYII=", "b9": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADvElEQVR42u2cv2vbQBTHZSMyBIMrtxC8RJlKh+6djMnUIX9Jhm6FTpk6FbJ16F+SIVMJnrp3KJnsLqYQbAKhQ6cO1inn53e/372TZT0IkeWTdPfR+37vdBel9+JlmXWxiTx1BdZ3i3diu5iWPw4ShgThQtqXFEqeGkIxLa8gjPXdIgmQHqdnVCB2ICDlPmdZdsOdJSww5GyAEEQ2VA2HQDJOKFFhaCXx60OW/fm4+XBy/bytgRIbSBQYRl+QG39ynRVvvm5lCATCJR1yGDpfgCCQBu+cj1M6ZDCsfAEBMRpP6nKr5SwplGAYrr6AQYChgqKQDpmfBMFQSULlCyoIT4+LbDAsUSAOUIKzxAuGURIKX4Agnh63GwmBcEvHCYbN6NHkCyoQTYBiBYPSF3QQTFA8pOPkJ0YY2q4SgDD5gm+ooJiyxNVPtDAECEpfoALiKx0dECUMDISrL8hpTRW661hCUQLJHcxT6wuqhq+/n5GBKM7n6HVG40m2Ws7qOslQqukAq/P3nWpT+YLNwIk7RuNJXR/bxvtP7tTSKKP5AqWMiikuGxoY0iO2DsTR8Wm9/e/v7+3Cr79tft9fejcWO7+oA2ayLuEsk6ZmBEX03WXS3uiHyoQrivN5g2AgMkkZO37URJnASm7d0fvLIPM0GWpjZKLtRYgzQpyfEgS5TLiA7E1vgt2tUPODxx8dn5JnBcmgK3aGCBAxGh8mkwCD88kOju6UFQYEYttAuRxHVrjJhACIkIzLHecCwQpDbpiNj3BCSAIDyxJ58ofTLJN5xr4ES2boZIH5B1a+FV1rlxlI3H56633s+y8/O89obWZw3d1kMAbD0moeNFVXyS6T0BlpihgMS5J6eGWGWNUSaxSiItyz5a7rr16ZIa+8I9/VF4JLfVR3yAfEajmzBXEh/726HDsLz6qV9zaFagE6NxzUOhC6ddg85OA9zIi044z1w/OzR/HqrN4ntuXPsKz8GZ5j7wZdqkYrs7ACIMrAshicgxyOm0AeDAwOEGwwQtKbCwQbDOgFTQQR3UDlHkEGgvUccgbJEGBW7W1vAiuv2lbt48wKL5msH+b1j8oT4He25eWyNudwqQd5ZriOG3TlsYEWzAYoK9OgLamBhlTA11Rj9lx57Eq4Vg4zVi7IZDBg2pr225poaC/GJpPYzwrcEs5DiHN1fXD8EaseOQVx1fggdL+rnELHKUYYbZzt8oLRplkum0DfRNLNjrck0LeRTK9ltTJUr2X1un9AxDyf0cHoYHQwOhgdjA7G4cR/ZHC2LMGwpswAAAAASUVORK5CYII=", "coin": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAALCAYAAACprHcmAAAAgElEQVR4nGNkQAICwvL/GdDAh7cPGWFsRmSF7w8+RFfLIGgvD9fAhKFQ5QSK4vcHH8JtZMJQeMcCw/QF6RANTHARJIWC9vIYGuDOYGBgwGoibsVEAKyKkUNl4zIkxR/ePmTE5UaYwoSZkOBDCecF6ZjhDFPIwIAUKTAN6IqRYxAArp03Zf9J6dMAAAAASUVORK5CYII="};
+const BADGEIMG={"b1":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEZ0lEQVR4Xu2cvY7TQBCAHYQoEBIEaGjg+nsAaCjQVYjHuLc4RIXgLfIYiOpEQQMPQA80NOgsJERBc2gcT25umBnPzu7aSc6fhJRL/LP7eWZ2vU5Y3Ln3qJlZc31qEe1q8RjbsDw+/zxleyaTQSS8QAHtatG9nErK6DK4hOXx+SsuA6RMIWQxZs3oRXSRQCVw2tXiddM078aOklFk0GjgEjA1+o5vvPRCgNGkVJVhpsSnl03z5e2684cnF6/XUSNKqZ06VWSYEqBI0s4fnjTLJ28uRQgXAoyROsVlWHWBi6AR0Hf4v/qhRUmNelJMhqsukIjATt598HQj4OzHx0mlZMtIrQuSBI4mRYgkGHW6IluinmTJ0FJCqwsARAJ21gsdcWrWk5CMwZQQ0kHj/elp99HzoyPTDRdijTrRepIkw0yJfiqt1QUaDSjAgsqh0VRTiktGbl1AER4JFE2INPKUqCeDMsyhkk2cYL6AdQGJikC4EMA76vTS3FN7UwaKEKfQSl2QhkqAR4VWI6TowW3psVOk0Km9NeqoMiQRQ3WBo0UFFXHj5sNut79/vl/aXZPHhQSkqELct/BchDVf+P3r26ZjWqdQAqJJ4eCxb92+WKHDAottokW2Xw4wizVyzbUV0t9HaCKgodhYfqUBjAgugoKf8TTiUqlwAIRg1PBi6sUvg9QIemKASiiBJYtKls6LbYsI8cvA220Gv0IlGZqIIaUuhl8GANFBqCliCvwy2ALMPuKXoaTJPuGXIaTJvuGeZ3jSxBpOKdJ2GlIRxf2tUSeCPzK2ME1SpHrwR8YmTdY3YxrthwPPebNZPvuafQyOPzK2bDSpId0fGYlpUuPKATUkIH4ZAdqfcigv7x+Yn3WdFvaF/UByLSH+NLkCzDIIs4xZhswcGYSqowlUfw3rM0D7vNZIAlSTUbPRtZjTZB8KaI0ZbvE0qdHIschKE/rsAii9vjBE6fNlRwYIoQvDpRvogV+UKCEZ+NgQH9pgY8ZeLZckWA+lh0hOE3hch4/v+DdwoHFSA2vAzwNtyRGRNM/QnlClfiWpFGfsQTUl8jTNLUP6tsyu4RHkrhmeg20r3ovplkGBVSh674B/a6tT1vbScQB6LNyGH3/o/VRCMiwxQzdgHjR5gCZPez+F5NHEEqFB1zx5R7eJcGRonZLCG6+otY83orTjlyAcGdoKd7eC3f+rAUrzykshLINe7Rys4utJu5KE0wTBCIlWdnqlMQV41ElRYJ1X2t5DSAY/mTd0tf2oWOm19p73vF5CMijW3ILDryagpYkWaVp6RqOBki0DGyd1nHaWC9RCH6Ejj9bREnMLSlYBjaKNRFNTJDIiY3+KEO34kfNaFJERzVevECtNSs5oJ0mTkniFeigSGRI0hOn8wcKTDlLBlkapCNkyPJWekjpH8R4/mqoUtwzvAsku45Kxy6tcKbh+lpVywC0n9rMshP43MLvO0K+iB3+9eJXY+XlGSWYZhFnGLENmjow5MubIGOQfL1qwjSIeqzoAAAAASUVORK5CYII=","b2":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADwUlEQVR42u2csW7bMBCGaUPwYBhwnRYIsth5gO6dMnTy4DfI0jfI2iHoVHTo2jfo0jfI4KmDp+59gMSLYaCwESDw4KmDTZei70geeSIllTdZCkVRn/77eSaTdF69nogchyhSD2A7vXwnP4/m61//JQwFwkw5lxRKkRrCaL7+pMPYTi+TAOnE9IwjiDMIQLvPQoiH2CqJAkNVgw5BquH44DoQERNKpTCMKfH9ixA/vh0Obu/+fTZAqRpIJTCsvqA+/O2dGH24LylEBxIrddhhmHxBBwE88Fl/MVOHDYaTLwAgLq5uTu02q0VSKMEwqL4AQdADg4KkDpufBMHAUgLzBQzCy/OTGAwnIBAClGCVeMGwpgTiCzqIl+en0rEOJHbqkGC4VI82X8BA1AGKEwxOXzBBsEHxSB2Sn1hhGKdKDYTNF3wDg2JTCdVPjDAkCE5f4ALimzomICgMCESoL+x3SxKAXn9cBRQUSEEwz0p8wRT73fIMiOxbhXJxdSM2q8VpTCqU43JABesZii+EpAT0xqkK0msTORYJBVIJHwwlNaryBWpgKjmkx4IMxB2G8hUbGhDFDzjb9vpjEIpPdKlpEgqCOzjv7ZUmWMw/vo0OY/r1N1tf3dA0qUNwqSMoTdoWXc40aXoUqdLElOspvMer6BLze7abb39el0vn948NUYZDmnA5O+cMkSxNKPLmShNOcEl34VOnRdjU2vJIpoxUM0ZWRoaRYWQYGUaGAYdtTTXq1Nrrj8V+t0xWRteuzpBvJ+YSIJciWGAMhpOzlXHuATbKM0JXpDliMJywjAOEof4KMxSb1aK0I841GA4IcmymPRPs+Qqk4czQ0eEb53wtNqtFaUNJDizGphLl1xW0mMk2+p5raeMZ23VvY0Cb0IVNAW0MbCO68Lmo4YrgmVq3fx7LsN5cn87Lz/oxdI16Th5D1+vX6veknK+kzsAeGoMH/RwC4HI/W7+ufdb+uwmkgtqX47rEbW/VtT2mFuh6rF/K/aKnCbU95BNYe6xf6vhq/RU+JOdrkSaYPG2O7/LmbLMR10xChmGTuGt7/Tx27Ho9l6qC6wzXWsDl7WHtKTVIlDrDJGmXOd9mcqb2VKX6mmht10BTGGlBGRw2h7uc961VfPrxrTW8DRSTvasfUORLfVBq/8nTBDNBrvLc1n+wgbq8LYo01TfoU0rb7ktVSBFqaNRawlRjuNQq1BqEzTPavNpFgtHGVS5bnP0lkm11vEXxYFwd14C0OqA/zerkf0DUgHI8w8gwMowMI8PIMJoZfwFP6c07PTPE7wAAAABJRU5ErkJggg==","b3":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAE1ElEQVR4Xu2csW7UQBCGHYQoEBIc0NAAdV4gVZ4AiRfgCYjS0nCiQqGhRfAEvAAST5CKF0gNNDQoJyREQYXm4rnMTWZmZ72zax/yJ0VcnE3O/vzP7N7Zx96de4+6mQuujy1itb88wH1YnJ18GXN/9sZKBpHwhAj4DI/HktI8GVzC4uzkFcpY7S/XD+HfMYQ0TUYvYp0EKoGz2l++7rr2KWkig6aBS8A09II2XnohQLPSqSrDLIl3n7rufd8vjw4uH1+kRpRSu3SqyDAlQF+gB3900C2On24lhAvp+0j10gmXYfUFLoImABsnR0tJjVknTIarL5BE4EHefXC4Of7zH6ejSimWkdsXJAkcTYqQJCiddZON6CdFMrSS0PoCQJOA/P71rbt1e/tlAQqRykeRUlw6g2QkS0IoB0kESKBwIUDL0smSYZZEv3pM9QWaBo2xpLhkRPYFngaLgNLJ6idJGeZUyRZOsF6w+sJQNCl09YqU9BNTBooQl9AZfeHvn++qhxs3H25+Zo2TGu+QfmLNOqoMSURuX6AzwnpWePtx/e/ixTMzJNa4ACmqEPdLeC7CWi9AX8CzjAdGoduoGD5WGgeCIU20dEAQbMd9ouXTvx1gykeuuUYh/esITQRIoA1SEsHBMamx/Oe8EYMQTA3vG178MkiPoE8MUAmQCKv2S0Ah+BxcPjZv2L8hQvwy8OU2A88Ql5A600OhfxelS1KG4O4ZayAdx5dPI60ZakmQeg70GxBCZ6QS/Mlgb8BQrGa5S/hlKGWSw+nLDznDk+NpD4nALwPLRMEqD5CAIuhjD7kCS/D3DKNMUhy+eb41xHuA8HvesRH4k5Eok9SqksLlTAW/jESZjEHOCfDgl2GUCU5t0Tvnpf3UGjCbIDl9IFVSUSIAfzIKobNJJJFL/2YyABSSOtt0bEv8U2shHgG8jHLkRdA0GV5AHH5pKcFmHdkzwpIBOwX1CztprUZzyUlUKVWSUXuKrZEKICwZAEYWE0LR0uIRJ42JLA+kSjJgR/nOpg5a+znfLv3tKEKTweGXAbQDpv1GokYKJKokI+eA8EC1A9a216BqMqyk5AhrRVEypAvEu0yRDGAKQmAfIvZjUJngZUO8aIM7knOFPYLcWxdSZCcDLtfh5Tt+LTXqDHmQrsxbF6I9uJOhXaHiQlpxblzZH3I1Dci+JUG6J2KqkAvRrhvhzGTAvQy0LPA+jaHmW0JuynffTJssExTSdVsfhdhi9fPr1veL+4+vbANgO0DHS9voWGs8/i6Ood9zPLdGJmWkgAPTdkLazsfT76WDs8ZHkz2bjI119kspTgYvCX52EW07RSofC16epRTLkOobD9xTPlyAVXZX+kDfg3hfGcrkykRrvkh0GijFyZBmEm3HtaRIZxwTYpVhNMUyPKVA4eO1kqLjpOfQ/k4JxTJ4A9Tmfm1toU2nWlossaWEysBGxqPtWSvwMVIarGYdQXgDRRHawUjkzCA1CU+GhjYLaCK0NYe2PYIqMlINz7O2sMqkVpLCy2QIqbWFp5lGMAkZ2BhpYuAx/WohJLRMctcQ3vFIjbUFZZCMXXq3K4dsGbvwLtdQkp9RQ+hn1XYM9weA3TIA+l/C7Aqet/uQLBn/O5OZWqfALIMwy5hlyMzJmJMxJyPJP2AeGX4mXnjaAAAAAElFTkSuQmCC","b4":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEP0lEQVR4Xu2bsY4TQQxAcwhRICQ4QEI0cD+Q+iqEqBDiOyjgC9JQXZMvgILvQIgKIaqr8wOBBiEhTkiIggrNJk68PtvjmfHM3iX7JEQIyWb2xfZ4ZzYHt+48nIysuDq0iOlseQxjWMyPToccz8FQkYEkPEcC3ofHQ0lpHhlUwmJ+9BpkTGfL7mH4ewghTSNjLaKLBCyBMp0tTyaT9lHSRAaOBioBomEtaONlLSTQLHWqytBS4u2H5eTN59W5v3o82TzWpNROnSoyNAkhEvDJh8cvnx31IoQKWdeR6qnjLkOrC1TEYr5NCyicFPya2qnjJsNSF3BEwEnevv9oc/6/vn8ZVEqxjNS6wEmgSFKYSAqp0xVZj3pSJENKCakuBHAkAH9+f53cuNm/LAAhXPoIUopnnSwZsZTg0oETESRgqJBAy9RJkqGlBPQLsbqAo0FiKCkmGZ51gUaDhkPqJNWTqAxtqqSNU+gXtLqQiyQFd69AST1RZYAIroWW6sIQxKTg/kSbdUQZnAitLlwEjFJEIeZLeCqC9gtQ9c9+ri7DW3B4d5uW4fNhTFjKejnANJwrpletgesIS+PUmtC/QA9D64YVc2TgGkEbp5QZojZYCJc2GmYZcLlN8RQBYU+JpR6MgetPUjDLCHRpMt8e3lMEcPapn9+HT9rVIHPNoAswu4hZhpQmu0RRmuSQWxdaYJbhmSbT0xe9c1scv2txrlHMMoZOExpRsRkmB3PNgNlkSM6e3uv+1MIswzNNLirV0oQrlDVC2xOzjByk3bKLijlN9oFRBmKUMcrgGSNjjAyeqlOrtPymXYto6xeHH38Ip+FDNRlSg6U1Xrn/54W7DOkSvRbXrj9wO7SbDBjUv7/f3Aan4SkBKJIRFmDpOmiNQbaieGotXZH2IIzBYxy9yMC3LmvA7hnsUcBAaqyWa6TeugBIt2hvZODddg24Eg3TZpCCN5RaSkm5XYGAb8+G7cfunvVu41nabd8H4G7ksDt/roCmbsldZmhTyM4muRu3lwnuSzdPrVx3GBqs8DxutODf2usx8N7U4wfwe2LHsWCWEUjpLvHg6Ps4edrxqXAQkXqcGMV9RgsgAjVSviiJpMjgwtIT7fgWIUDuOJNkeNgv+XatQnLHWZwmeIBcbrfCY08mKTLoB8I3IM0qNGy5ik+LIDfTcNAoyT0OxiwjFnrajGE5Qen42nG598TGqWGWgZEiREsTqSeQehSP3iWVLBkBbrASUmMWkARKz1siKLd2FRfQUqQZwjpzeJIdGalzuVbtU4RInys9n0K2jNRCpVV7SDvL9YyWJrnpAQyeJp6UplZ2ZGjF0jKV5iLNZADX81jJkmGp6JoQ3Kxxr5N6C+vnSq+LwcrYp9UuzDkZ+7DKJbH5JZJ1dXwH2fwyqfezLOu+yS6Bf7MW/fXiPrFTfUYpowzEKGOUwTNGxhgZY2RE+Q8S4Y9eWF8ItAAAAABJRU5ErkJggg==","b5":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAE10lEQVR4Xu2cvWsUURDANyIWIvgVAjY5QSFVLA0q11gqWFgGLSysBXsre8HawkLJf6D/wCEhtqkCCl4aQUKCIBZWMuvNOTeZ99689+btR9gfHFku6+bt72bmzb7dc+nC5VE18I/TbYsYTbY2cAzT8eZOm+NZaisyiIT7RMAH2G5LSuORwSVMx5svUMZoslVvws82hDQaGTMRdSRQCZzRZOtlVTUfJY3IoNHAJWA0zATNvcyEAI2lTlEZvpR4vfepevVjWp/t85XRfNsnpXTqFJHhkwCRQE8etp+t3VmIEC5kVkeKp465DF9d4CKm4/9pgYWTQ/cpnTpmMjR1gUYEnuSlK+P5+R9+n7QqJVtGbF2QJHBcUoRIgtSpi6xFPcmS4UoJV10AaCQgv35Oq3PnFy8LUIiUPg4p2bNOkoxQSkjpIIkACRQuBGgydaJk+FJi1jUeC/kYzpxdrXdvS4pKhrYuYPgeHXyLcVBdXL463x+FSFISUieqngRl+KZK3jhBvwCkytj5vF1t3Ly1IMQnhXavSE498cpAEVIL7aoLuTIAjZDUeuKbdZwyJBH4Sbj6BQzjnMhAJCFG9cQpRH0Jz0Vo+oVYQADlz+/9YymDMxAtsjBdwweBY6LpE1PYT8UMGK8jrEXERhLAp2UQgj0Mrxta1JFBU4M3TnxgyJv3H4PjePronrPO0FlGwhUlAAiRCqwPtQy83Oa4RAB4oqWRpKQQnSYUn4g+oo4MvgBTGkwRKKIc2phZopbhShMfmppBwbQK1QpplrFALQOoZ5OIvxpbM6gEX/GD4lhCiLpmlE4Tlwg4cXwhKEpKoRzUMlLSJAU8URSwd/ClOrp9o/5JpZQQUjRNQjWD1wgqAk6eA++tLV+f9xAx3aUGtYyUNImtGRIrDx4uvI1CStC5NIFUkKKCS6FY1Q51ZLTB+urdxVWv9SfV9u7bYkNRR0YbwJXp19139QsoKQLonAwoilAk8eSvrT8Ofg5WHWnnZCAoBAAhGBXwPp11LOmEDFzP4IszcOKwaAMv2KYiStCZAgpCoAvFdYjQWgSKs0oRoIiM0IVWCN/CDF3FshRRTIYFoaU7axHmMkoMkDZUJY5PKZImlpQWQOnEbNIVsmRIN4j7TJYMoAtCYAwW40iqGXgbEe+f4ECaXi2PfXQhRHRkQDOEDRF9RACjRBpgCaQnfXwPtmhQR4Zr3udCmuJQuIWAhHoUF9GPJITa5C5BrnVUD8J5IwOeZaBpgc9ppJpvEvJQvvph2mCaoJCqWvgqxBx+Bx2vS6Q76/A71/4A/Z3rOKHju9A8GhmUoYFemOHVJ+C6YJP2p/8OxeB+0v5UiuvvxBI9m5xkTCJDCm9X2Pved+E6vjUmMrAW8HDVpIkG1/GtMUsTqThaUvr4gElkIPwT9M0cHH6yUlSVjpBsGa7USEkRlwCKNhVTyJah7SdwqnVNoZb9SirZMvAkpbDHmYN/mlwITTMktV/JwayAxtBEMUzBJDJS+oAYIbF9TComMlLbYa0QXzF2pVwKraSJJVqhGkwiQ4KGNm6HIkiTDlLBtuo/smXE9hNWfUmJfiNJRp9Wu2KIltGHVa5Ugt9RQ+h31XqG+gvAahkA/S9h+oJmuQ+JknHS6X2fYckggzDIGGTIDJExRMYQGUH+Auaj+93WmmeOAAAAAElFTkSuQmCC","b6":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEEUlEQVR4Xu2csW4TQRCGLwhRICQToKEBi5rOBRVVKsTT0KRBVIgmDU+DqFJRUbijRoaGBiWyhCio0NgeZzLZ2Z3Znd072/dJSAY7673v/pld38Uc3X/4tBtZc7tvEZP54gXOYTmbfu1zPr3JIBJeo4DJfLF62JeU5jK4hOVs+o7LACl9CDlq2TM2IlZJoBI4k/nifdd1n1qnpIkMmgYuAUtjc+BbLxshQDMpVWXESuLs+6L7cLk+9rfH3fZxTErt0qkiIyYBkkAPHh6fPpteSwgXArQoHXcZsb7ARSxnV2WxOeAb/YO+pnbpuMnQ9AWaCDzIB49fbgVc/PrSq5RiGda+EJLAkaQEkgSrzqrJevSTIhlSSUh9AaBJQP4sf3T3Jtc/FqCQUPkIUopXnSwZqZIIlUNIBEigcCFAy9IxyYiVBO4XUn2BpkGiLykqGZ59gachhkPpmPpJUkZsqeQbJ9gvYDnQmi/hzt0nohS6e0VK+klUBooIbaFTfcFTBuBVOrFVR5QREmHpCyjj47ebGyktb55PV8lwbrKikFvaiXEREEf4A0slXy4tfcEKjM3Hx/fHOVFCpSRhup6BnyMQrQQ4wxSeFvq8Nkl8b4JzgUSCFIsERC2D9githNpgQmg/2UrJEKIuE/y4zalZElpCpZODWgYA6aAMQYQnWWViJdUHUs+3Qp0MqUz2CXUysExOGx/9v78/Ve/I9yM5qGXw65QWSpbWz+fn0bd6dXJimUqUsUwIahmh1WTfaFImqdUi9TxAyyFVOrmokzGuJgOiVhqye8a+o+4ZJZQsrS1pIsODQTXQQ6BJMlJLZ+r5VjSR4cG4mjRGvek6BEYZhOo9g+8xrGg+ontcywCKZMBVaek6qNcEW1JcJqHbfq2BOXjMIysZeOsQ71HgRFpfLbfef01hTgbcqcK7VfzmstcZ0hD6dYXYL7ZoUCeD3+pHvO62W7mIXCiW5ppCJSPnvuXQ0AhSyQA0gw0V7clUy9By+fvq9zGOH63vvsO/4WOO9HoO/DwfJzZuDq4yrJOVXh+TiD9DJXphXk0sSGkoIZQQL1yTkUONM5xL7zJoerRiaiQOqFom2oMbCq7JwHpGYmc9dnapRHxcKw0UVxlAaNLSgfB/x79bX+9FtgzNfiK2DNLlkydJWnJDZcfTKJ0QDVkyrPsJaYKacfhrNKnJ3Yy5NFBpglb4OLkHlUtWMmKEogyEyio1TkiyNI51/BDuMqQVxJoeaacpjeOxM3UpEykNVvg4oeYYw/p6TlYyYvsJidCBasbhZzw0DqUkIVkypNXBum/wGkd6XytqGdoLJLuMSsYuX+WyoPpalmXAgZP3tSyE/jcwu07qW9HJby8eEi77jH1hlEEYZYwywozJGJMxJiPJf04qimd8d/j/AAAAAElFTkSuQmCC","b7":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEEklEQVR42u2bsXIaMRCGZeaGgvGME5PGDaRw6/oqV5R5Ab+AC/MOqfIOScEL5AVSpqKipk1h3NA4eJhhXKRKEXQj1ru6XWlPOsht47tDFtJ3/79adHD2bjg2XfyLIvcAbhb3pT1elrNFzrGc5VKGA+GTc/lHTihFbgjLcvbZea36mwNIUmXsQbyBgLT7kkMlSWC4aoAQrBr2E4dAklqnURg+S3z79d18/f3TGGPMdDipjn1QmgbSCIy6vOBOfjqcmIfruwOFQCCprKMOw5cXIAhkwm/6S2kdNRicvICBuLy6rdpt1vOsUKJhSPMCBgEGBYWwjlo+iYJBWYLKCxSE3XZlzi/GKBABlGiVBMGoswSVFyCI3XZ1cA6BpLaOCAaneqzLCxSINkBhwdDMCz4IdVACrCPKJ7UwfEslBFGXF7D48/pUHfcHIxGUOpVI84kXhgWhmRcgACogGC3r+ICQMDAQMXkBA+AqC7urGBgFKCSQQpA8xXkBA4ABtcdUHnD72SFQLq9uzWY9r9q7/ey3A/T3M9y8QFmCAoBNHvuQVveJ1va/eX06eH97bKFgKlGD4Q6akxeoT6VcEBww9n2hSmwbKZAetyE1aGqVkICYDidoH1x577Yr0ZIdDQMbdN0AuCAw0BYEF4hG9EJsIm0fCuLl+TEpkGib1LWX2gSCSBlRNtFWBwTx/sNHsn44epssy1lrQSS1iZ2srVPaBiKZTZblzLw8Px4kxLaBSGYTd5IuEAu3DSCS2MSdHATycH3XGhBim8QEBgQunxIQ1N5Hq2D4BgmBuBbigmiyAGtMGdSgIRAJiJOxCQVEAsICbsIijcGwg/VJ+mZx3xpFNK4MDpAQ2zWlimQ2iQWSAkTjMNzBhwBZlrNkIJIooz8YHViGC8VtlwKEMQm/4NYfjKrNXGwXm1JQKhBJYbgTw6DkhKBiE+yBjtQ6mCVygFBRxvnFOHhnWmvSoTdFBYZ9nGefUdjBaGzXx0LwPWpUt4lbObpfEbCD07pLUhCb9TwKhEgZ1JIIgaSKjedJfmiRV3DVcOzBAVRodtbW4N5MlToD7ljB7T14zd3csedUH75+YMBNo+RLK5wcdZ1q5wNgIVH9xE6+FZs7MaENQFUZUOIxg5X2o/W+qjlDaoc6sNz/P3mbYMnUl6xbZRNqFaDsw7GVqxBfe98KlC1nSF+jAFDnnPZZlRFTQ2jVIpStQkEVoSBiaghJP/AaR22hSbynlfSa6CdmZcq2tHKyfUgNQamJW7Jnh6E1QKrm8NkkVkm9JtWgsUxL+pa2V1FGSAmOTVRac3BqixiFFBp2qKsVpLWItB+uldRgnMJulwqMY97lkgTrZ1knNN+wn2UBICcRUT/Y+9+i1yHoYHQwOhgdjA5GB0Mz/gKIT5++CRGPygAAAABJRU5ErkJggg==","b8":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAAEZUlEQVR4Xu2csW7UQBBAHYQoEBIEkBANnERJQYWoqFKgE19Ag/IjqfiREw1fgE4UqagQFQUl0pEGIaFESFEKKjQ+jzPMze7Ormd3fYdfE8cxvt13M+O1d83erTsPm4k1V2uLWMxXz7ANh8vZp5rt2asVGUTCSyLgPWzXklI8MriEw+XsCGUs5qt2E37WEFI0MjoRbSRQCZzFfPWmacpHSREZNBq4BIyGTlDvpRMCFEudrDJ8KfH57ar5+m7d98evmn7bJyV36mSR4ZMAkUA7D9tPX8/+iRAupKsj2VPHXIavLnARh8vLtMDCyaHH5E4dMxmaukAjAjt5+/7zvv+nPz5WlTJYRmxdkCRwXFKESILUaYusRT0ZJMOVEq66AEiRQMG/oxApfRxSBl91kmSEUkJKB40IfgxQMnWiZPhSAscLobqAYCfPXtzr9+1/+Nlcu/6guXFz8+axhBSVDMu6cP77e9v5Pxcn7U9JBsKlJKROVD0JyvBdKvnACcYLUqgDKAFBGRyIDI5LCh29IkPqiVcGipCG0Jq6IEmgcCGSCFeUpNYT31XHKUMSEVsXeDS4ACk+ERSDeuIUor6F5yJ84wWthBTw3FQKXI6hnmCbaPp0jwNUH6WWAeB9BELHDDQlXPXAR+y/OW+aDSGYOiBFqich1DJojXBJALBTy+Pj0GcnMz84aD8HhAA8SoAUIVe0LcLbbQ5NiRIiAC4a2mCRmmoZmCYUiwaMiaQ0iQFC2gIp7WKuQhrUkeFKEx9WIgDLc7lQR0afJkuNY5kn39ZPv5EvjzYveZpjcqGODP6cchdRy0hJk21DLaNPkx1GXTMs0kSqERzNMblQR8aUJgPJOSTPgTpNUtkmIeo0+R/IHhkSmtFkjYja6sjQPh3TUiUyanzrGkwjA78pTRoMIdf5zSMDhMCtda4GI9YpApjLALChsc81Q+QQQMkiI+e3lxPTmrHtDJIhTehsM4NkAGMQAm2waEdSzcDZcJw/wYaUfloeO9UYIjoyYKYKZ6voEgGMEqmBOZBm5n1rODSoI4PPUKEQPufKBeXi9OJkY8mTZomCj+QlCRTNEkZr2JLIjdO7lkwmLUlAQus6JSkxM98p4Pk1kRCzDj2YJmCSrvYHcPGKlDo8SiTOfl1+k/t313MndB+Cf9NgsSwyKKPrfPtSjCRFWhPhAzpNO4m/UykxErr20Uju14bStmtQyUAw39h7Ie37IpqIsMZ6KXWUDEkKuar0L9GEkFJiCDF1wUeSDCrFVU988DRJhS6st1guPUiGUE/o+2alMBEBDJZhBU0d3I4tpEMpLoN3EH8v3XGJIjJ4wXSNLVy1pJSoIjIAaWzh2u8ai+Qm+q51lykWGdIQHHDtr0ExGa68h/08LWoxijRBIbUpFhkhaIRwOTt1NfGlCIUeV0oAJVtkSA9exk4WGTVu5y0IvqMWA31EWAizmzTAVAZA/9uY3FjctlPMZWwzoxhnjIVJBmGSMcmQmSJjiowpMoL8BXe6rzWmibMzAAAAAElFTkSuQmCC","b9":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEMAAABNCAYAAAD9wNkDAAADvElEQVR42u2cv2vbQBTHZSMyBIMrtxC8RJlKh+6djMnUIX9Jhm6FTpk6FbJ16F+SIVMJnrp3KJnsLqYQbAKhQ6cO1inn53e/372TZT0IkeWTdPfR+37vdBel9+JlmXWxiTx1BdZ3i3diu5iWPw4ShgThQtqXFEqeGkIxLa8gjPXdIgmQHqdnVCB2ICDlPmdZdsOdJSww5GyAEEQ2VA2HQDJOKFFhaCXx60OW/fm4+XBy/bytgRIbSBQYRl+QG39ynRVvvm5lCATCJR1yGDpfgCCQBu+cj1M6ZDCsfAEBMRpP6nKr5SwplGAYrr6AQYChgqKQDpmfBMFQSULlCyoIT4+LbDAsUSAOUIKzxAuGURIKX4Agnh63GwmBcEvHCYbN6NHkCyoQTYBiBYPSF3QQTFA8pOPkJ0YY2q4SgDD5gm+ooJiyxNVPtDAECEpfoALiKx0dECUMDISrL8hpTRW661hCUQLJHcxT6wuqhq+/n5GBKM7n6HVG40m2Ws7qOslQqukAq/P3nWpT+YLNwIk7RuNJXR/bxvtP7tTSKKP5AqWMiikuGxoY0iO2DsTR8Wm9/e/v7+3Cr79tft9fejcWO7+oA2ayLuEsk6ZmBEX03WXS3uiHyoQrivN5g2AgMkkZO37URJnASm7d0fvLIPM0GWpjZKLtRYgzQpyfEgS5TLiA7E1vgt2tUPODxx8dn5JnBcmgK3aGCBAxGh8mkwCD88kOju6UFQYEYttAuRxHVrjJhACIkIzLHecCwQpDbpiNj3BCSAIDyxJ58ofTLJN5xr4ES2boZIH5B1a+FV1rlxlI3H56633s+y8/O89obWZw3d1kMAbD0moeNFVXyS6T0BlpihgMS5J6eGWGWNUSaxSiItyz5a7rr16ZIa+8I9/VF4JLfVR3yAfEajmzBXEh/726HDsLz6qV9zaFagE6NxzUOhC6ddg85OA9zIi044z1w/OzR/HqrN4ntuXPsKz8GZ5j7wZdqkYrs7ACIMrAshicgxyOm0AeDAwOEGwwQtKbCwQbDOgFTQQR3UDlHkEGgvUccgbJEGBW7W1vAiuv2lbt48wKL5msH+b1j8oT4He25eWyNudwqQd5ZriOG3TlsYEWzAYoK9OgLamBhlTA11Rj9lx57Eq4Vg4zVi7IZDBg2pr225poaC/GJpPYzwrcEs5DiHN1fXD8EaseOQVx1fggdL+rnELHKUYYbZzt8oLRplkum0DfRNLNjrck0LeRTK9ltTJUr2X1un9AxDyf0cHoYHQwOhgdjA7G4cR/ZHC2LMGwpswAAAAASUVORK5CYII=","coin":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAALCAYAAACprHcmAAAAgElEQVR4nGNkQAICwvL/GdDAh7cPGWFsRmSF7w8+RFfLIGgvD9fAhKFQ5QSK4vcHH8JtZMJQeMcCw/QF6RANTHARJIWC9vIYGuDOYGBgwGoibsVEAKyKkUNl4zIkxR/ePmTE5UaYwoSZkOBDCecF6ZjhDFPIwIAUKTAN6IqRYxAArp03Zf9J6dMAAAAASUVORK5CYII="};
 const COIN=BADGEIMG.coin;
-const ACTS={4:['Breaking down the question','Lock Cracker','b1'],6:['IBISWorld','Report Hunter','b5'],7:['Business Source Premier','Business Searcher','b2'],8:['Consumer marketing scenarios','Mind Reader','b3'],9:['Evaluating sources','Source Checker','b7'],10:['Using AI responsibly','AI Ace','b8']};
-const ACT_ORDER=[4,6,7,8,9,10];
+const ACTS={4:['Breaking down the question','Keyword Finder','b1'],15:['Plan your evidence','Evidence Planner','b4'],6:['IBISWorld','Report Finder','b5'],7:['Business Source Premier','Business Searcher','b2'],8:['From scenario to search','Search Maker','b3'],9:['Evaluating sources','Source Checker','b7'],14:['Sustainability claims and the SDGs','Claim Checker','b6'],10:['Using AI responsibly','AI Pro','b8']};
+const ACT_ORDER=[4,15,6,7,8,9,14,10];
 const RQ='What are the key elements of a marketing strategy and a marketing plan, and how do the two differ?';
 const DEFQ='("marketing strategy" OR "strategic marketing") AND ("marketing plan" OR "marketing planning") AND (element* OR component*)';
 const BSPQ='(soy OR "plant based" OR "non dairy" OR "lactose free") AND milk';
@@ -656,7 +741,7 @@ function sorter(host,items,choices,onDone){let wrong=0,left=items.length;
  host.innerHTML=items.map((it,i)=>`<div class="sc" id="${host.id}c${i}" role="group" aria-labelledby="${host.id}t${i}"><span class="st" id="${host.id}t${i}">${it.t}</span><div class="sb">${choices.map(c=>`<button class="pick" type="button" data-i="${i}" data-c="${c[0]}">${c[1]}</button>`).join('')}</div><p class="sf fb" aria-live="polite"></p></div>`).join('');
  host.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b||b.disabled)return;const it=items[+b.dataset.i],card=b.closest('.sc'),f=card.querySelector('.sf');
   if(b.dataset.c===it.a){b.classList.add('right');card.querySelectorAll('.pick').forEach(x=>x.disabled=true);card.classList.add('done');f.innerHTML=`<span class="ok">✓</span> ${it.fb}`;left--;onDone(left,wrong)}
-  else{wrong++;b.classList.add('wrong');b.disabled=true;f.innerHTML=`<span class="no">Not quite.</span> ${it.hint||'Try the other option.'}`}});
+  else{wrong++;b.classList.add('wrong');b.disabled=true;f.innerHTML=`<span class="no">Not correct.</span> ${it.hint||'Try the other option.'}`}});
  onDone(left,wrong)}
 
 /* ---------- Pop-overs ---------- */
@@ -683,7 +768,7 @@ function mcq(host,cfg,onRight){ // cfg:{q,opts:[{t,ok,fb}]}
  host.innerHTML=`${cfg.q?`<p class="eq" style="margin:0">${cfg.q}</p>`:''}<div class="opts"></div><p class="fb" aria-live="polite"></p>`;
  const box=host.querySelector('.opts'),fb=host.querySelector('.fb');let solved=false;
  (cfg.shuffle===false?cfg.opts:shuffle(cfg.opts)).forEach(o=>{const b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o.t;box.appendChild(b);
-  b.addEventListener('click',()=>{if(solved)return;if(o.ok){solved=true;b.classList.add('right');box.querySelectorAll('.opt').forEach(x=>x.disabled=true);fb.innerHTML=`<span class="ok">✓ ${o.fb||'Right.'}</span>`;onRight&&onRight()}else{b.classList.add('wrong');fb.innerHTML=`<span class="no">${o.fb||'Not quite. Try again.'}</span>`}})});
+  b.addEventListener('click',()=>{if(solved)return;if(o.ok){solved=true;b.classList.add('right');box.querySelectorAll('.opt').forEach(x=>x.disabled=true);fb.innerHTML=`<span class="ok">✓ ${o.fb||'Right.'}</span>`;onRight&&onRight()}else{b.classList.add('wrong');fb.innerHTML=`<span class="no">${o.fb||'Not correct. Try again.'}</span>`}})});
  return{solved:()=>solved}}
 
 
@@ -700,7 +785,7 @@ const P4={t:false,l:false,perfect:true,fin(){if(this.t&&this.l)G.complete(4,this
  tags.forEach(t=>t.addEventListener('click',()=>{cur=t.dataset.t;tags.forEach(x=>x.setAttribute('aria-pressed',x===t))}));
  function draw(){qh.innerHTML=W.map((w,i)=>`<button type="button" class="wq ${tagged[i]?'t-'+tagged[i]:''}" data-i="${i}" aria-label="${esc(w[0])}${tagged[i]?', tagged '+NAMES[tagged[i]]:', not tagged'}">${tagged[i]?`<span class="wt">${NAMES[tagged[i]]}</span>`:''}${esc(w[0])}</button>`).join(' ')+'.'}
  qh.addEventListener('click',e=>{const b=e.target.closest('.wq');if(!b)return;const i=b.dataset.i;tagged[i]=tagged[i]===cur?'':cur;draw();$('#qfb').innerHTML='';qh.querySelector(`[data-i="${i}"]`).focus()});draw();
- $('#qchk').addEventListener('click',()=>{let ok=0;const fb=[];W.forEach((w,i)=>{const g=(tagged[i]||'')===w[1]||(w[0]==='marketed to'&&tagged[i]==='con');if(g)ok++;else fb.push(`<li><span class="no">✗</span> <b>${esc(w[0])}</b> ${w[1]?'is a '+NAMES[w[1]].toLowerCase()+'.':'isn’t needed for searching.'}</li>`)});
+ $('#qchk').addEventListener('click',()=>{let ok=0;const fb=[];W.forEach((w,i)=>{const g=(tagged[i]||'')===w[1]||(w[0]==='marketed to'&&tagged[i]==='con');if(g)ok++;else fb.push(`<li><span class="no">✗</span> <b>${esc(w[0])}</b> ${w[1]?'is a '+NAMES[w[1]].toLowerCase()+'.':'is not needed for searching.'}</li>`)});
   const all=ok===W.length;checks++;
   $('#qfb').innerHTML=all?`<li><span class="ok">✓ All correct.</span> Your search could be <b>"plant based milk" AND "young consumers"</b>, then limit it to Australia and 2020 onwards. Now try <b>2 Build your search</b>.</li>`:fb.join('')+`<li>Key concepts become your search words. Limiting words narrow your search by place, time, organisation or source type.</li>`;
   if(all){if(!P4.t){P4.t=true;P4.perfect=checks===1}$('#bdT1').classList.add('done');P4.fin()}});
@@ -758,7 +843,7 @@ const P4={t:false,l:false,perfect:true,fin(){if(this.t&&this.l)G.complete(4,this
   const target=W.map(w=>{const pl=pool(w);return pl.length?pl[Math.floor(Math.random()*pl.length)]:w.i});
   let ticks=red?0:10;
   const step=()=>{if(ticks>0){W.forEach(w=>{w.i=(w.i+1)%(w.t.length-1)});ticks--;draw();const b2=host.querySelector('.lbody');if(b2)b2.classList.add('rolling');const l2=host.querySelector('.lever');if(l2)l2.classList.add('pulled');setTimeout(step,70)}
-   else{let n=0;W.forEach((w,k)=>{w.i=target[k];const c=w.t[w.i];if(c!==OWN&&!w.p.includes(c)){w.p.push(c);n++}});rolling=false;shuf=true;msg=left()?`✓ Added ${n} word${n>1?'s':''}. Remove any that don’t fit your question.`:'✓ Every word is in your search. Remove any that don’t fit your question.';focusSel=left()?'[data-a="shuffle"]':'[data-a="copy"]';draw()}};
+   else{let n=0;W.forEach((w,k)=>{w.i=target[k];const c=w.t[w.i];if(c!==OWN&&!w.p.includes(c)){w.p.push(c);n++}});rolling=false;shuf=true;msg=left()?`✓ Added ${n} word${n>1?'s':''}. Remove any that do not fit your question.`:'✓ Every word is in your search. Remove any that do not fit your question.';focusSel=left()?'[data-a="shuffle"]':'[data-a="copy"]';draw()}};
   step()}
  host.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id&&e.target.id.startsWith('own')){e.preventDefault();host.querySelector(`[data-a="ownok"][data-k="${e.target.id.slice(3)}"]`).click()}});
  draw()})();
@@ -776,8 +861,8 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  $('#bchk').addEventListener('click',()=>{tries++;const pr=$('#bf1').checked,d=document.querySelector('input[name="bd"]:checked').value,st=[...document.querySelectorAll('.bst:checked')].map(x=>x.value);const fb=$('#bfb');
   if(!pr){fb.innerHTML='<span class="no">Not yet.</span> Which filter keeps only peer-reviewed articles?';return}
   if(d!=='5'){fb.innerHTML='<span class="no">Nearly.</span> Check the publication date. You want the last five years.';return}
-  if(st.some(v=>v!=='aj')){fb.innerHTML='<span class="no">Nearly.</span> News and reports aren’t peer reviewed. Untick them.';return}
-  fb.innerHTML='<span class="ok">✓ Spot on.</span> Peer reviewed plus a date range gives you recent, quality research.';$('#brun').hidden=false;$('#bsT1').classList.add('done');G.complete(7,tries===1)});
+  if(st.some(v=>v!=='aj')){fb.innerHTML='<span class="no">Nearly.</span> News and reports are not peer reviewed. Untick them.';return}
+  fb.innerHTML='<span class="ok">✓ Correct.</span> Peer reviewed plus a date range gives you recent, quality research.';$('#brun').hidden=false;$('#bsT1').classList.add('done');G.complete(7,tries===1)});
  $('#bgo').addEventListener('click',()=>{const q=built();G.log('bsp','Business Source Premier',q+'\nPeer reviewed, 2022 to 2026');openWin(ebq(q))})})();
 
 /* ================= P2b Ask a question ================= */
@@ -790,18 +875,45 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  $('#nlgo').addEventListener('click',()=>{const q=$('#nlq').value.trim();if(!q)return;G.log('bspq','Business Source Premier question',q);$("#bsT2").classList.add("done");openWin(ebq(q))});
  draw()})();
 
+/* ================= P15 Plan your evidence ================= */
+(function(){const o=$('#evo');if(!o)return;
+ const S=['IBISWorld industry report','Peer-reviewed research in Business Source Premier','Australian Bureau of Statistics','News sources','Company website or company report'];
+ const NO=['An industry report describes a whole industry. It is not the best start for this need.','Peer-reviewed research explains why things happen. It is not the best start for this need.','The Australian Bureau of Statistics publishes official figures about Australia’s population and economy. It is not the best start for this need.','News sources report recent events. They are not the best start for this need.','A company writes its own website and reports. They are not the best start for this need.'];
+ const Q=[{q:'How big is the plant-based milk industry in Australia, and is it growing?',a:0,can:'Industry revenue, growth, products and the major companies.',chk:'It does not explain why individual consumers choose a product.'},
+  {q:'Why do consumers choose plant-based milk over dairy milk?',a:1,can:'Tested explanations of consumer behaviour, checked by experts.',chk:'The study may be about another country or an earlier year. Check the place and the date.'},
+  {q:'How many people aged 18 to 24 live in Australia?',a:2,can:'Official population figures for Australia. The website is free to use.',chk:'It does not show what those people buy or think.'},
+  {q:'How has a brand promoted its oat milk in the last year?',a:3,can:'Recent campaigns, product launches and events.',chk:'A news story may repeat a company press release. It does not show that a campaign worked.'},
+  {q:'What does a brand say about the environmental impact of its products?',a:4,can:'The claims, goals and plans of the company, in its own words.',chk:'It is not independent. Compare the claims with an independent source.'}];
+ let i=0,wrong=0;const nx=$('#evx');
+ function ask(){if(i>=Q.length){$('#evn').textContent='ALL DONE';$('#evq').innerHTML='<span class="ok">✓ All five planned.</span> Most research questions need more than one kind of evidence.';$('#evp').innerHTML=Q.map(()=>'<i class="ok"></i>').join('');o.innerHTML='';$('#evf').innerHTML='';nx.hidden=true;G.complete(15,wrong===0);return}
+  $('#evn').textContent='RESEARCH NEED '+(i+1)+' OF '+Q.length;$('#evq').textContent=Q[i].q;$('#evp').innerHTML=Q.map((x,k)=>`<i class="${k<i?'ok':k===i?'on':''}"></i>`).join('');
+  o.innerHTML=S.map((t,k)=>`<button class="opt" type="button" data-k="${k}">${esc(t)}</button>`).join('');$('#evf').innerHTML='';nx.hidden=true}
+ o.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const c=Q[i],k=+b.dataset.k;
+  if(k===c.a){b.classList.add('right');o.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+   $('#evf').innerHTML=`<div class="here"><span class="ok">✓ Correct.</span> Start with ${esc(S[k])}.<dl><dt>What it can show</dt><dd>${c.can}</dd><dt>What to check</dt><dd>${c.chk}</dd></dl></div>`;
+   nx.hidden=false;nx.querySelector('button').textContent=i===Q.length-1?'Finish':'Next research need';nx.querySelector('button').focus()}
+  else{wrong++;b.classList.add('wrong');b.disabled=true;$('#evf').innerHTML=`<div class="miss"><span class="no">Not this one.</span> ${NO[k]} Try another source.</div>`}});
+ nx.querySelector('button').addEventListener('click',()=>{i++;ask();$('#evq').focus()});ask()})();
+
 /* ================= P6 IBISWorld ================= */
 (function(){const nav=$('#inav');if(!nav)return;bindTabs($('#p6'));let t1=false,t2=false,wrong=0;
  const fin=()=>{if(t1&&t2)G.complete(6,wrong===0)};
- const R=[['Milk and Cream Processing in Australia',false,'This report covers dairy milk and cream, not plant-based milk.'],['Soy and Almond Milk Production in Australia',true,'IBISWorld groups soy, almond and other plant-based milks in one industry. The report isn’t named the way you searched, so read the titles before you choose.'],['Dairy Cattle Farming in Australia',false,'This report covers the farms that produce raw milk.']];
- const run=()=>{const v=$('#ibq').value.trim().toLowerCase();const m=$('#ibm');if(!v){m.innerHTML='<span class="no">Type soy milk first.</span>';return}
-  if(!/soy|milk/.test(v)){m.innerHTML='<span class="no">For this practice, search for soy milk.</span>';return}
-  m.innerHTML='3 practice results for '+esc($('#ibq').value.trim())+'.';$('#ibres').hidden=false;
-  $('#ibl').innerHTML=R.map((r,i)=>`<button class="opt" type="button" data-i="${i}">${esc(r[0])}</button>`).join('');$('#ibfb').innerHTML='';$('#ibl').querySelector('.opt').focus()};
- $('#ibgo').addEventListener('click',run);$('#ibq').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run()}});
+ const PX='https://my-ibisworld-com.wwwproxy1.library.unsw.edu.au';
+ const R=[['Milk and Cream Processing in Australia',false,'This report covers dairy milk and cream, not plant-based milk.'],['Soy and Almond Milk Production in Australia',true,'IBISWorld groups soy, almond and other plant-based milks in one industry. The title does not match your search words exactly, so read the titles before you choose.'],['Dairy Cattle Farming in Australia',false,'This report covers the farms that produce raw milk.']];
+ const inp=$('#ibq'),m=$('#ibm');let shown='';
+ function sug(){const raw=inp.value.trim(),v=raw.toLowerCase();$('#ibfb').innerHTML='';
+  if(v.length<3){$('#ibres').hidden=true;m.textContent=v?'Keep typing.':'';shown='';return}
+  if(!/soy|milk|oat|almond|plant/.test(v)){$('#ibres').hidden=true;m.innerHTML='<span class="no">For this practice, type soy milk.</span>';shown='';return}
+  if(shown===v)return;shown=v;
+  $('#ibs1').innerHTML=[raw,'australia '+v+' market'].map(t=>`<button class="opt" type="button" data-s="${esc(t)}"><span aria-hidden="true">🔍</span>${esc(t)}<span class="ar" aria-hidden="true">›</span></button>`).join('');
+  $('#ibl').innerHTML=R.map((r,i)=>`<button class="opt" type="button" data-i="${i}"><span aria-hidden="true">📄</span>${esc(r[0])}<span class="ar" aria-hidden="true">›</span></button>`).join('');
+  $('#ibres').hidden=false;m.textContent='Suggestions are shown below the search bar. 2 suggested searches and 3 suggested results.'}
+ inp.addEventListener('input',sug);
+ $('#ibs1').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;$('#ibfb').innerHTML='<b>A suggested search</b> opens a list of results for those words. To go straight to a report, choose from <b>Suggested results</b>.'});
  $('#ibl').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const r=R[+b.dataset.i];
-  if(r[1]){b.classList.add('right');$('#ibl').querySelectorAll('.opt').forEach(x=>x.disabled=true);$('#ibfb').innerHTML=`<span class="ok">✓ That’s the one.</span> ${r[2]} Now try <b>2 Find the chapter</b>.`;G.log('ibis','IBISWorld report',r[0]);t1=true;$('#ibT1').classList.add('done');fin()}
-  else{wrong++;b.classList.add('wrong');b.disabled=true;$('#ibfb').innerHTML=`<span class="no">Not quite.</span> ${r[2]}`}});
+  if(r[1]){b.classList.add('right');$('#ibl').querySelectorAll('.opt').forEach(x=>x.disabled=true);$('#ibfb').innerHTML=`<span class="ok">✓ Correct.</span> ${r[2]} Now try <b>2 Find the chapter</b>.`;$('#iblive').hidden=false;G.log('ibis','IBISWorld report',r[0]);t1=true;$('#ibT1').classList.add('done');fin()}
+  else{wrong++;b.classList.add('wrong');b.disabled=true;$('#ibfb').innerHTML=`<span class="no">Not this one.</span> ${r[2]}`}});
+ $('#ibown').addEventListener('click',()=>openWin(PX+'/'));
  let i=0;
  const S=['Performance','Products and Markets','Geographic Breakdown','Competitive Forces','Companies','External Environment'];
  const WHY={'Performance':'Performance covers revenue, profit and the outlook for the industry.','Products and Markets':'Products and Markets breaks revenue down by product and by who buys it.','Geographic Breakdown':'Geographic Breakdown shows where in Australia the industry operates.','Competitive Forces':'Competitive Forces covers market concentration and barriers to entry.','Companies':'Companies covers the major companies and their market share.','External Environment':'External Environment covers the outside drivers, regulation and policy.'};
@@ -819,17 +931,17 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
   if(b.dataset.s===c.a){b.className='right';nav.querySelectorAll('button').forEach(x=>x.disabled=true);$('#ifb').innerHTML=`<div class="here"><span class="ok">✓ ${esc(c.a)}.</span> ${c.here}</div>`;nx.hidden=false;nx.querySelector('button').textContent=i===Q.length-1?'Finish ▶':'Next question ▶';nx.querySelector('button').focus()}
   else{wrong++;b.className='wrong';b.disabled=true;$('#ifb').innerHTML=`<div class="miss"><span class="no">${esc(b.dataset.s)}?</span> ${WHY[b.dataset.s]} Try another chapter.</div>`}});
  nx.querySelector('button').addEventListener('click',()=>{i++;ask();if(i>=Q.length){t2=true;$('#ibT2').classList.add('done');fin()}$('#iq').focus()});
- $('#igo').addEventListener('click',()=>openWin('https://wwwproxy1.library.unsw.edu.au/login?url=https://my.ibisworld.com/'));ask()})();
+ $('#igo').addEventListener('click',()=>openWin(PX+'/'));ask()})();
 
 /* ================= P8 Consumer marketing scenarios ================= */
 (function(){const host=$('#scn');if(!host)return;
  const SC=[{n:'Scenario A',t:'A plant-based milk brand wants more Gen Z customers to buy its products.',w:[['A',0],['plant-based milk',1],['brand wants more',0],['Gen Z customers',1],['to',0],['buy',1],['its products',0]],
    k:[['plant-based milk','"plant based" OR "non dairy" OR soy OR oat','milk'],['Gen Z customers','"Generation Z" OR "Gen Z" OR "young consumers"'],['buy','purchas* OR buy*']],
    q:'("plant based" OR "non dairy" OR soy OR oat) AND milk AND ("Generation Z" OR "Gen Z" OR "young consumers") AND (purchas* OR buy*)'},
-  {n:'Scenario B',t:'A supermarket wants to know if sustainable packaging changes what shoppers buy.',w:[['A supermarket wants to know if',0],['sustainable packaging',1],['changes what',0],['shoppers',1],['buy',1]],
-   k:[['sustainable packaging','"sustainable packaging" OR "eco-friendly packaging"'],['shoppers','consumer* OR shopper*'],['buy','purchas* OR buy*']],
-   q:'("sustainable packaging" OR "eco-friendly packaging") AND (consumer* OR shopper*) AND (purchas* OR buy*)'},
-  {n:'Scenario C',t:'A cafe chain wonders whether an oat milk surcharge puts customers off.',w:[['A cafe chain wonders whether an',0],['oat milk',1],['surcharge',1],['puts',0],['customers',1],['off',0]],
+  {n:'Scenario B',t:'An oat milk brand wants to tell Australian shoppers about its lower carbon emissions.',w:[['An',0],['oat milk',1],['brand wants to tell',0],['Australian',1],['shoppers',1],['about its lower',0],['carbon emissions',1]],
+   k:[['oat milk','"oat milk" OR "plant based milk"'],['Australian','Australia*'],['shoppers','consumer* OR shopper*'],['carbon emissions','"carbon emissions" OR "carbon footprint" OR sustainab*']],
+   q:'("oat milk" OR "plant based milk") AND Australia* AND (consumer* OR shopper*) AND ("carbon emissions" OR "carbon footprint" OR sustainab*)'},
+  {n:'Scenario C',t:'A cafe chain wants to know if an oat milk surcharge makes customers buy less.',w:[['A cafe chain wants to know if an',0],['oat milk',1],['surcharge',1],['makes',0],['customers',1],['buy less',0]],
    k:[['oat milk','"oat milk" OR "plant based milk"'],['surcharge','price OR pricing OR surcharge'],['customers','consumer* OR customer*']],
    q:'("oat milk" OR "plant based milk") AND (price OR pricing OR surcharge) AND (consumer* OR customer*)'}];
  let cur=0,sel=new Set(),checks=0,solved=new Set(),first=null;
@@ -839,8 +951,8 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;drawS();reset();host.querySelector(`[data-i="${cur}"]`).focus()});
  $('#scw').addEventListener('click',e=>{const b=e.target.closest('.wq');if(!b)return;const i=+b.dataset.i;if(sel.has(i))sel.delete(i);else sel.add(i);drawW();$('#scw').querySelector(`[data-i="${i}"]`).focus()});
  $('#scchk').addEventListener('click',()=>{const s=SC[cur];checks++;const miss=s.w.filter((w,i)=>w[1]&&!sel.has(i)).length,extra=s.w.filter((w,i)=>!w[1]&&sel.has(i)).length;const fb=$('#scfb');
-  if(miss||extra){fb.innerHTML=`<span class="no">Not quite.</span> ${miss?miss+' key idea'+(miss>1?'s are':' is')+' still missing. ':''}${extra?extra+' selected word'+(extra>1?'s aren’t':' isn’t')+' needed for searching. ':''}Look for the product, the people and what they do.`;return}
-  fb.innerHTML='<span class="ok">✓ That’s it.</span> Each key idea becomes a line in your search.';
+  if(miss||extra){fb.innerHTML=`<span class="no">Not correct.</span> ${miss?miss+' key idea'+(miss>1?'s are':' is')+' still missing. ':''}${extra?extra+' selected word'+(extra>1?'s are not':' is not')+' needed for searching. ':''}Look for the product, the people, the place and the main action or issue.`;return}
+  fb.innerHTML='<span class="ok">✓ Correct.</span> Each key idea becomes a line in your search.';
   $('#sckl').innerHTML=s.k.map(k=>`<li><b>${esc(k[0])}</b> becomes <code>${esc(k[1])}</code>${k[2]?` and <code>${esc(k[2])}</code>`:''}</li>`).join('');$('#scq').textContent=s.q;$('#scout').hidden=false;
   G.log('scen'+cur,s.n+' search',s.q);if(first===null)first=checks===1;solved.add(cur);drawS();G.complete(8,first)});
  $('#scrst').addEventListener('click',()=>{reset();$('#scw').querySelector('.wq').focus()});
@@ -848,12 +960,42 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  $('#scgo').addEventListener('click',()=>openWin(ebq(SC[cur].q)));
  drawS();drawW()})();
 
+/* ================= P14 Sustainability claims and the SDGs ================= */
+(function(){const nh=$('#sdgn');if(!nh)return;
+ const P=[['SDG 3','Good health and well-being'],['SDG 6','Clean water and sanitation'],['SDG 12','Responsible consumption and production'],['SDG 13','Climate action']];
+ const ord=[2,0,3,1];let pn=null,pt=null,done=0,miss=0,qwrong=0;
+ nh.innerHTML=P.map((p,i)=>`<button type="button" class="pair" data-n="${i}" aria-pressed="false">${p[0]}</button>`).join('');
+ $('#sdgt').innerHTML=ord.map(i=>`<button type="button" class="pair" data-t="${i}" aria-pressed="false">${P[i][1]}</button>`).join('');
+ const fb=$('#sdgfb');
+ function pick(e){const b=e.target.closest('.pair');if(!b||b.disabled)return;const isN=b.dataset.n!==undefined;
+  (isN?nh:$('#sdgt')).querySelectorAll('.pair:not(.ok)').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+  if(isN)pn=+b.dataset.n;else pt=+b.dataset.t;
+  if(pn===null||pt===null){fb.textContent=isN?'Now select its name.':'Now select its number.';return}
+  const a=nh.querySelector(`[data-n="${pn}"]`),c=$('#sdgt').querySelector(`[data-t="${pt}"]`);
+  if(pn===pt){[a,c].forEach(x=>{x.classList.add('ok');x.disabled=true;x.setAttribute('aria-pressed','false')});done++;fb.innerHTML=`<span class="ok">✓ Match.</span> ${P[pn][0]} is ${P[pn][1]}.`;
+   if(done===P.length){fb.innerHTML='<span class="ok">✓ All four matched.</span> Now answer the questions below.';$('#sdgq').hidden=false;ask();$('#sdgqq').focus()}}
+  else{miss++;[a,c].forEach(x=>x.setAttribute('aria-pressed','false'));fb.innerHTML='<span class="no">Not a match.</span> Try another pair.'}
+  pn=pt=null}
+ nh.addEventListener('click',pick);$('#sdgt').addEventListener('click',pick);
+ const Q=[{q:'Where can you find the official goals, targets and indicators?',c:['A company’s marketing page','The United Nations SDG website','An AI chatbot'],a:1,why:'The United Nations publishes the official goals, targets and indicators. Go to the original source.'},
+  {q:'A plant-based milk brand says its products support SDG 13, Climate action. What should you check?',c:['Nothing, the claim is enough','How many people shared the claim online','The actions, evidence and date behind the claim'],a:2,why:'A stated link to an SDG is a claim. Look for the evidence behind it, and check how recent it is.'},
+  {q:'Which source is independent of the brand?',c:['A peer-reviewed study comparing the emissions of different milks','The brand’s sustainability report','The brand’s social media posts'],a:0,why:'A company writes its own reports and posts. Compare them with an independent source, such as peer-reviewed research.'}];
+ let qi=0;
+ function ask(){const x=Q[qi];$('#sdgqn').textContent='QUESTION '+(qi+1)+' OF '+Q.length;$('#sdgqq').textContent=x.q;$('#sdgqf').innerHTML='';$('#sdgqx').hidden=true;
+  $('#sdgqo').innerHTML=x.c.map((c,i)=>`<button class="opt" type="button" data-i="${i}">${esc(c)}</button>`).join('')}
+ $('#sdgqo').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const x=Q[qi];
+  if(+b.dataset.i===x.a){b.classList.add('right');$('#sdgqo').querySelectorAll('.opt').forEach(o=>o.disabled=true);$('#sdgqf').innerHTML=`<span class="ok">✓ Correct.</span> ${x.why}`;
+   if(qi<Q.length-1){$('#sdgqx').hidden=false;$('#sdgqx button').focus()}else{G.complete(14,miss+qwrong===0)}}
+  else{qwrong++;b.classList.add('wrong');b.disabled=true;$('#sdgqf').innerHTML='<span class="no">Not this one.</span> Try another answer.'}});
+ $('#sdgqx button').addEventListener('click',()=>{qi++;ask();$('#sdgqq').focus()});
+})();
+
 /* ================= P7 Evaluating sources ================= */
 (function(){const host=$('#ev');if(!host)return;
  const T=(k,t)=>`<span class="stype">${k}</span>${t}`;
  sorter(host,[{t:T('Industry report','A report on the plant-based milk market, published in 2014'),a:'cur',fb:'The market has changed a lot since 2014. Look for the most recent report.',hint:'Look at the date.'},
   {t:T('Blog post','“Why oat milk is the only healthy choice”, published on an oat milk brand’s website'),a:'pur',fb:'The brand wrote it to sell its product. Look for independent sources too.',hint:'Why was it written?'},
-  {t:T('Website article','An article on milk alternatives with no author or organisation named'),a:'auth',fb:'With no named author or organisation, you can’t tell whether the source is an expert.',hint:'Who wrote it?'},
+  {t:T('Website article','An article on milk alternatives with no author or organisation named'),a:'auth',fb:'With no named author or organisation, you cannot tell whether the source is an expert.',hint:'Who wrote it?'},
   {t:T('News','A news story quoting a market size figure that differs from the original industry report'),a:'acc',fb:'Always check a figure against the original source before you use it.',hint:'Do the facts check out?'},
   {t:T('Scholarly research','A peer-reviewed study on dairy farming methods in Norway, when your topic is plant-based milk marketing in Australia'),a:'relv',fb:'Peer reviewed, but a different topic and country. Check how closely it matches your question.',hint:'Does it match your question?'},
   {t:T('Industry survey','A survey on milk preferences funded by a plant-based milk company'),a:'pur',fb:'The funder benefits from good news about plant-based milk. Check for bias, and compare with independent sources.',hint:'Who paid for it, and why?'}],
@@ -865,11 +1007,11 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
  const fin=()=>{if(s1&&done.size===4)G.complete(10,w1+w2===0)};
  const T=(k,t)=>`<span class="stype">${k}</span>${t}`;
  sorter(host,[{t:T('Course guidelines','Check your course outline before using AI in an assessment'),a:'do',fb:'Each course and assessment can have different rules on AI.'},
-  {t:T('Academic integrity','Paste AI-generated text into your work as your own'),a:'dont',fb:'Don’t claim AI-generated material as your own.'},
+  {t:T('Academic integrity','Paste AI-generated text into your work as your own'),a:'dont',fb:'Do not claim AI-generated material as your own.'},
   {t:T('Academic integrity','Acknowledge AI content you use, even after rewriting it in your own words'),a:'do',fb:'Quotes, paraphrases and summaries of AI content all need acknowledging.'},
   {t:T('Personal information','Put your zID or a classmate’s email address into a prompt'),a:'dont',fb:'Keep your own and others’ personal information out of prompts.'},
-  {t:T('Accuracy','Check what AI tells you against reliable, credible sources'),a:'do',fb:'AI can produce invalid or made-up information, and may contain bias.'},
-  {t:T('Translation','Use AI to translate your writing into English without permission'),a:'dont',fb:'Check with your convenor whether AI translation is allowed in your course.'}],[['do','Do'],['dont','Don’t']],
+  {t:T('Accuracy','Check what AI tells you against reliable, credible sources'),a:'do',fb:'AI can produce invalid or invented information, and may contain bias.'},
+  {t:T('Translation','Use AI to translate your writing into English without permission'),a:'dont',fb:'Check with your convenor whether AI translation is allowed in your course.'}],[['do','Do'],['dont','Do not']],
   (left,wrong)=>{w1=wrong;$('#m8').innerHTML=left?(6-left)+' of 6 sorted':'<span class="ok">✓ All sorted.</span> Now try <b>2 Check the output</b>.';if(!left&&!s1){s1=true;$('#ait1').classList.add('done');fin()}});
  const C=[['acc','Is the output relevant and accurate?'],['src','Are the generated sources real or credible?'],['miss','Is anything important missing?'],['tool','Would another tool or source do better?']];
  const H=[{a:'acc',fb:'A figure with no source could be wrong. Check it against trusted sources, such as an IBISWorld industry report.'},{a:'src',fb:'AI tools can invent citations that look real. Search for it in the Library collection or Business Source Premier before you use it.'},{a:'miss',fb:'AI can oversimplify and generalise. Research further for the full picture.'},{a:'tool',fb:'Some AI tools are trained on data with a cut-off date, though others can also search the web. For recent developments, check a tool that searches live or a Library database.'}];
@@ -879,14 +1021,14 @@ function splitQ(q){const out=[];let d=0,inq=false,cur='';for(let i=0;i<q.length;
   if(done.has(k)){q.innerHTML=`<p style="margin:0"><span class="ok">✓ Checked.</span> ${H[k].fb}</p>`;return}
   q.innerHTML=`<p class="hq">Part ${k+1}. “${esc(b.querySelector('.tx').textContent)}” Which check does it need?</p><div class="opts" role="group" aria-label="Checks">${C.map(c=>`<button class="opt" type="button" data-c="${c[0]}">${c[1]}</button>`).join('')}</div><p class="fb" aria-live="polite"></p>`;
   q.querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>{if(o.dataset.c===H[k].a){o.classList.add('right');q.querySelectorAll('.opt').forEach(x=>x.disabled=true);q.querySelector('.fb').innerHTML=`<span class="ok">✓ Right.</span> ${H[k].fb}`;done.add(k);b.classList.remove('sel');b.classList.add('dn');b.insertAdjacentHTML('beforeend','<span class="sr">, checked</span>');const nxt=[0,1,2,3].find(i=>!done.has(i));sl.querySelectorAll('.hl').forEach(x=>x.classList.toggle('nx',+x.dataset.h===nxt));if(nxt!==undefined)q.querySelector('.fb').innerHTML+=` <b>Now select part ${nxt+1}.</b>`;
-    $('#m9').innerHTML=done.size===4?'<span class="ok">✓ All four checked.</span> Look beyond the tool, at the sources it cites and the ones it might be missing.':done.size+' of 4 checked';if(done.size===4)$('#ait2').classList.add('done');fin()}
-   else{w2++;o.classList.add('wrong');o.disabled=true;q.querySelector('.fb').innerHTML='<span class="no">Not quite.</span> Try another check.'}}));
+    $('#m9').innerHTML=done.size===4?'<span class="ok">✓ All four checked.</span> Check the sources the AI answer cites. Also think about which sources it has not used.':done.size+' of 4 checked';if(done.size===4)$('#ait2').classList.add('done');fin()}
+   else{w2++;o.classList.add('wrong');o.disabled=true;q.querySelector('.fb').innerHTML='<span class="no">Not correct.</span> Try another check.'}}));
   q.querySelector('.opt').focus()}))})();
 
 /* ================= P11 Badge wall ================= */
 (function(){const host=$('#wall');if(!host)return;
 const NKEY='mk-mark2012-name';
- const rank=n=>n>=6?'Research Legend':n>=4?'Research Pro':n>=2?'Research Explorer':'Research Rookie';
+ const rank=n=>n>=8?'Research Expert':n>=6?'Research Pro':n>=3?'Research Explorer':'Research Beginner';
  function draw(){const st=G.state(),n=G.doneCount(),pts=G.points();
   host.innerHTML=`<div class="bh2"><p class="kick">MARK2012 - Library research skills</p><p class="big">${rank(n)}</p><p class="sub"><img class="coin" src="${COIN}" alt="" style="width:20px;height:20px"> ${pts} points, ${n} of ${ACT_ORDER.length} badges</p></div>
   <div class="bgrid">${ACT_ORDER.map(p=>`<div class="bcard ${st.done[p]?'':'off'}"><img src="${BADGEIMG[ACTS[p][2]]}" alt="" width="117" height="134"><b>${ACTS[p][1]}</b><span>${st.done[p]?'Earned':'Not yet'}</span></div>`).join('')}</div>
@@ -908,7 +1050,7 @@ const NKEY='mk-mark2012-name';
    let fs=46;x.font=`700 ${fs}px ${F}`;while(x.measureText(name).width>620&&fs>24){fs-=2;x.font=`700 ${fs}px ${F}`}
    y+=52;x.fillStyle='#111';x.fillText(name,L,y);const nw=Math.max(x.measureText(name).width+40,240);x.fillStyle='#c9a227';x.fillRect(L,y+12,nw,2);y+=50}
   else y+=56;
-  const msg=n>=tot?'for earning all six Library research badges, as a ':n?`for earning ${n} of ${tot} Library research badges, as a `:'Complete the activities to earn your first badge, and become a ';
+  const msg=n>=tot?'for earning all eight Library research badges, as a ':n?`for earning ${n} of ${tot} Library research badges, as a `:'Complete the activities to earn your first badge, and become a ';
   x.fillStyle='#333';x.font='19px '+F;x.fillText(msg,L,y);const mw=x.measureText(msg).width;x.font='700 19px '+F;x.fillText(rank(n),L+mw,y);const rw=x.measureText(rank(n)).width;x.font='19px '+F;x.fillText('.',L+mw+rw,y);
   const ims=await Promise.all(ACT_ORDER.map(p=>li(BADGEIMG[ACTS[p][2]])));x.imageSmoothingEnabled=false;
   const by=y+26;ims.forEach((im,k)=>{const p=ACT_ORDER[k],bx=L+k*98;x.globalAlpha=st.done[p]?1:.25;x.drawImage(im,bx+8,by,70,80);x.globalAlpha=st.done[p]?1:.45;
@@ -927,28 +1069,40 @@ const NKEY='mk-mark2012-name';
 /* ================= P12 Business research prompt ================= */
 (function(){const host=$('#pb');if(!host)return;
  const ST=[
-  {t:'Intent',h:'What you’re trying to do, and why.',c:['I’m an undergraduate marketing student researching the plant-based milk industry in Australia.','I want to find industry and consumer information on plant-based milk.']},
+  {t:'Intent',h:'What you are trying to do, and why.',c:['I am an undergraduate marketing student researching the plant-based milk industry in Australia.','I want to find industry and consumer information on plant-based milk.']},
   {t:'Context',h:'The background the AI needs, such as the industry, market, segment and dates.',c:['Focus on soy, almond and oat milk brands sold in Australia.','My consumer segment is Australian university students.','Only use information from 2024 to 2026.']},
   {t:'Instruction',h:'The task, and the format you want back.',c:['Summarise the main trends in the plant-based milk industry in five points.','Suggest keywords I could search in Business Source Premier and IBISWorld.']},
   {t:'Sources',h:'Which sources to use and what to show for each.',c:['Use authoritative sources, such as industry reports, government reports and peer-reviewed research.','Give the author, date and link for every source.','Point out when a source is promotional, such as a company press release.']},
-  {t:'Check',h:'Reduce the risk of invented or outdated answers.',c:['Don’t invent figures or references.','Tell me if you’re unsure, rather than guessing.','Flag anything that may be out of date.']}];
- const val={};let focus=0;
- host.innerHTML=`<div class="pbuild"><div>${ST.map((s,i)=>`<div class="ps" data-i="${i}"><span class="pn">${i+1}</span><div><label class="f" for="pi${i}">${esc(s.t)}</label><span class="small">${esc(s.h)}</span><textarea id="pi${i}" rows="2" style="margin-top:6px"></textarea><div class="chips">${s.c.map(c=>`<button class="chip" type="button" data-i="${i}" data-c="${esc(c)}">${esc(c.length>48?c.slice(0,46)+'…':c)}</button>`).join('')}</div></div></div>`).join('')}</div>
+  {t:'Check',h:'Reduce the risk of invented or outdated answers.',c:['Do not invent figures or references.','Tell me if you are unsure, rather than guessing.','Tell me if anything may be out of date.']}];
+ const val={};let cur=0;
+ host.innerHTML=`<div class="pbuild"><div>
+  <div class="pnav2" role="group" aria-label="Prompt steps">${ST.map((x,i)=>`<button type="button" class="pst" data-go="${i}"><span class="pn">${i+1}</span>${esc(x.t)}<span class="sr dn"></span></button>`).join('')}</div>
+  <div class="pcard"><label class="f" for="pta" id="ptl"></label><span class="small" id="pth"></span>
+   <textarea id="pta" rows="3"></textarea>
+   <p class="advh" id="pchh" style="margin:10px 0 6px">Suggestions. Select one to add it.</p><div class="pch2" id="pch" role="group" aria-labelledby="pchh"></div>
+   <div class="row"><button class="btn ghost" type="button" id="pbk">Back</button><button class="btn" type="button" id="pnx">Next step</button></div></div></div>
  <div><p class="boxh">Your prompt</p><div class="pprev" id="pp" aria-live="polite"></div><div class="pmeter"><span id="pmt">0 of 5 steps</span><span class="pb"><span id="pmb"></span></span></div>
  <div class="row" style="margin-top:10px"><button class="btn" type="button" id="pcp">Copy prompt</button></div>
  <p class="prule"><b>Check everything.</b> AI can invent figures and references. Check them in Business Source Premier or IBISWorld before you use them.</p>
- <div class="tip"><p style="margin:0 0 4px"><b>Tips</b></p><ul style="margin:0;padding-left:18px"><li>Use the formula Intent + Context + Instruction.</li><li>Put the instruction at the start or end. AI can overlook information in the middle of a long prompt.</li><li>Leave out anything that isn’t relevant to the task.</li><li>Refine your prompt and try again.</li></ul></div></div></div>`;
- ST.forEach((s,i)=>{const ta=$('#pi'+i);ta.addEventListener('input',()=>{val[i]=ta.value.trim();draw()});ta.addEventListener('focus',()=>{focus=i;draw()})});
- host.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const i=+c.dataset.i,ta=$('#pi'+i),t=c.dataset.c;let v=ta.value.trim();
-  if(v.includes(t)){v=v.replace(t,'').replace(/\s{2,}/g,' ').trim()}else{v=(v?v+' ':'')+t}
-  ta.value=v;val[i]=v;focus=i;draw()});
- function draw(){const n=ST.filter((_,i)=>val[i]).length;const miss=ST.findIndex((_,i)=>!val[i]);const hi=val[focus]?focus:miss;
-  $('#pp').innerHTML=ST.map((s,i)=>val[i]?`<span${i===hi?' class="hl2"':''}>${esc(val[i])}</span>`:'').filter(Boolean).join('\n\n')||'<span class="small">Fill in the steps to build your prompt.</span>';
-  host.querySelectorAll('.ps').forEach((p,i)=>{p.classList.toggle('done',!!val[i]);p.querySelector('.pn').textContent=val[i]?'✓':i+1});host.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(($('#pi'+c.dataset.i).value||'').includes(c.dataset.c))));
+ <details class="ptips"><summary>Prompt tips</summary><ul style="margin:6px 0 0;padding-left:18px"><li>Use the formula Intent + Context + Instruction.</li><li>Put the instruction at the start or end. AI can overlook information in the middle of a long prompt.</li><li>Leave out anything that is not relevant to the task.</li><li>Refine your prompt and try again.</li></ul></details></div></div>`;
+ const ta=$('#pta');
+ function show(){const x=ST[cur];$('#ptl').textContent='Step '+(cur+1)+' of 5, '+x.t;$('#pth').textContent=x.h;ta.value=val[cur]||'';
+  $('#pch').innerHTML=x.c.map(c=>`<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${(val[cur]||'').includes(c)}">${esc(c)}</button>`).join('');
+  $('#pbk').disabled=cur===0;$('#pnx').textContent=cur===4?'Finish':'Next step';draw()}
+ function draw(){const n=ST.filter((_,i)=>val[i]).length;
+  $('#pp').innerHTML=ST.map((x,i)=>val[i]?`<span${i===cur?' class="hl2"':''}>${esc(val[i])}</span>`:'').filter(Boolean).join('\n\n')||'<span class="small">Fill in the steps to build your prompt.</span>';
+  host.querySelectorAll('.pst').forEach((b,i)=>{b.classList.toggle('done',!!val[i]);b.querySelector('.pn').textContent=val[i]?'✓':i+1;b.querySelector('.dn').textContent=val[i]?', done':'';if(i===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
+  host.querySelectorAll('#pch .chip').forEach(c=>c.setAttribute('aria-pressed',String((val[cur]||'').includes(c.dataset.c))));
   $('#pmt').textContent=n+' of 5 steps';$('#pmb').style.width=(n/5*100)+'%'}
+ ta.addEventListener('input',()=>{val[cur]=ta.value.trim();draw()});
+ $('#pch').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const t=c.dataset.c;let v=ta.value.trim();
+  if(v.includes(t)){v=v.replace(t,'').replace(/\s{2,}/g,' ').trim()}else{v=(v?v+' ':'')+t}ta.value=v;val[cur]=v;draw()});
+ host.querySelector('.pnav2').addEventListener('click',e=>{const b=e.target.closest('.pst');if(!b)return;cur=+b.dataset.go;show();ta.focus()});
+ $('#pbk').addEventListener('click',()=>{if(cur>0){cur--;show();ta.focus()}});
+ $('#pnx').addEventListener('click',()=>{if(cur<4){cur++;show();ta.focus()}else{$('#pcp').focus()}});
  const prompt=()=>ST.map((_,i)=>val[i]).filter(Boolean).join('\n\n');
  $('#pcp').addEventListener('click',e=>{copyText(prompt(),e.currentTarget);G.log('prompt','Business research prompt',prompt())});
- draw()})();
+ show()})();
 
 /* ================= P10 Check your learning ================= */
 (function(){const ul=$('#qlog');if(!ul)return;const d=()=>{const it=Object.values(G.state().log).sort((a,b)=>a.t-b.t);ul.innerHTML=it.length?it.map(i=>`<li><b>${esc(i.l)}</b><span>${esc(i.v)}</span></li>`).join(''):'<li><span class="small">Your searches will appear here.</span></li>'};G.onChange(d);d()})();
